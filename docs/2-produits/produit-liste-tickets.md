@@ -5,6 +5,7 @@ title: "2.6 La liste des tickets"
 sidebar_label: "2.6 La liste des tickets"
 sidebar_position: 6
 guide_version: "8.1"
+video: SS9se1uXQw0
 ---
 
 ## À quoi sert cet écran
