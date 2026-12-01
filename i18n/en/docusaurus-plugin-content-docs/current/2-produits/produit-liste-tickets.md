@@ -5,6 +5,7 @@ title: "2.6 The issues list"
 sidebar_label: "2.6 The issues list"
 sidebar_position: 6
 guide_version: "8.1"
+video: IHlQil_lOcg
 ---
 
 ## What this screen is for
