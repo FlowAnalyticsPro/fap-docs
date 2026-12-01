@@ -5,7 +5,6 @@ title: "2.6 La liste des tickets"
 sidebar_label: "2.6 La liste des tickets"
 sidebar_position: 6
 guide_version: "8.1"
-video: goNDLqalcus
 ---
 
 ## À quoi sert cet écran
@@ -34,7 +33,7 @@ En-tête du produit › Liste des tickets.
 - **Filtrer la liste** : choisissez un champ dans Filtre, par exemple le type, l’étape, le statut, la version ou la feature, puis ses valeurs, et cliquez sur Appliquer. La corbeille d’un filtre le retire ; RÀZ les retire tous.
 - **Choisir les colonnes affichées** : cliquez sur la roue dentée. Glissez les champs et les étapes du flux dans la liste des colonnes, mettez-les dans l’ordre voulu, puis cliquez sur Confirmer.
 - **Trier** en cliquant sur l’en-tête d’une colonne.
-- **Ouvrir le détail d’un ticket** : cliquez sur sa ligne. Vous voyez ses temps de flux, son efficience et son parcours dans le flux, étape par étape, en durée ou en répartition.
+- **Ouvrir le détail d’un ticket** : cliquez sur sa ligne. Le détail rassemble l’essentiel du ticket : ses principaux temps selon son état (temps de flux et efficience, vieillissement, blocage), son parcours dans le flux, étape par étape, avec la date d’entrée, la durée et la répartition, puis sa planification, sa classification et son suivi. Échap ou Fermer referme le détail.
 - **Consulter le ticket dans Jira** : cliquez sur l’icône en fin de ligne, ou sur celle du détail du ticket.
 - **Exporter la liste** : cliquez sur l’icône de téléchargement, puis choisissez CSV, Microsoft Excel ou JSON.
 
