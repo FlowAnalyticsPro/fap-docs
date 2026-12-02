@@ -85,4 +85,4 @@ When performance goals are defined, each card is compared with its goal. To unde
 
 ## See also
 
-[2.3 The initial configuration](./premiere-configuration.md) · [2.5 The charts](./produit-graphiques.md) · [2.6 The issues list](./produit-liste-tickets.md) · 2.7 The forecast · 2.9 Product settings — Custom Dashboards, KPI's Goals
+[2.3 The initial configuration](./premiere-configuration.md) · [2.5 The charts](./produit-graphiques.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.7 The forecast](./produit-prevision.md) · 2.9 Product settings — Custom Dashboards, KPI's Goals
