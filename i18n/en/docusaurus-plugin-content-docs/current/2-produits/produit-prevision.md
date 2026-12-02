@@ -42,7 +42,7 @@ Product header › Forecast.
 - **Filter the issues taken into account**: version, feature, component, label, sprint, issue type.
 - **Set the simulation**:
   - for How Many, FAP suggests today’s date and the date one month later; change them if needed. The end date cannot go beyond the length of the period: with 3 months ago, the forecast covers 3 months at most;
-  - for When, enter the number of issues to complete from today’s date. FAP suggests the number of issues to do and in progress.
+  - for When, FAP suggests today’s date and the number of issues to do and in progress; change them if needed.
 
   Then click Apply. Reset Filters goes back to the default values.
 - **Read a precise probability**: hover over a bar, for example “46.77 % probability to complete 84 issues”.

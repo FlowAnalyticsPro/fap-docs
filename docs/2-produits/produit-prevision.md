@@ -43,7 +43,7 @@ En-tête du produit › Prévision.
 - **Filtrer les tickets pris en compte** : version, feature, composant, label, sprint, type de tickets.
 - **Régler la simulation** :
   - pour Combien, FAP propose la date du jour et la date un mois plus tard ; modifiez-les si besoin. La date de fin ne peut pas aller au-delà de la durée de la période analysée : avec les 3 derniers mois, la prévision porte au plus sur 3 mois ;
-  - pour Quand, indiquez le nombre de tickets à terminer à partir de la date du jour. FAP propose le nombre de tickets à faire et en cours.
+  - pour Quand, FAP propose la date du jour et le nombre de tickets à faire et en cours ; modifiez-les si besoin.
 
   Cliquez ensuite sur Appliquer. RÀZ filtres revient aux valeurs par défaut.
 - **Lire une probabilité précise** : survolez une barre, par exemple « Probabilité de 46,68 % pour finir 84 tickets ».
