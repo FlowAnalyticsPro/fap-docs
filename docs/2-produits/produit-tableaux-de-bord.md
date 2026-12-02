@@ -85,4 +85,4 @@ Lorsque des objectifs de performance sont définis, chaque carte se compare à s
 
 ## Voir aussi
 
-[2.3 La première configuration](./premiere-configuration.md) · [2.5 Les graphiques](./produit-graphiques.md) · 2.6 La liste des tickets · 2.7 La prévision · 2.9 Réglages du produit — Tableaux de bord personnalisés, Objectifs de performance
+[2.3 La première configuration](./premiere-configuration.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · 2.7 La prévision · 2.9 Réglages du produit — Tableaux de bord personnalisés, Objectifs de performance
