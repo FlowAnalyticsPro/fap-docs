@@ -5,6 +5,7 @@ title: "2.7 The forecast"
 sidebar_label: "2.7 The forecast"
 sidebar_position: 7
 guide_version: "8.1"
+video: XEZru95MyN8
 ---
 
 ## What this screen is for
