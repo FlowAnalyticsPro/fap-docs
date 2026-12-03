@@ -84,6 +84,8 @@ Distinguez les deux sources : les chiffres, niveaux et scores sont calculés par
 - Les indicateurs portent sur la période de calcul du produit. Les parties marquées « État actuel » décrivent le travail en cours à la date des données.
 - Les durées sont exprimées en jours ouvrés, selon les jours ouvrés du produit.
 - L’Analyse 360 porte sur le produit entier : le sélecteur Vue du tableau de bord ne s’y applique pas.
+- L’analyse d’Alice n’est pas conservée : quand vous revenez sur l’écran, lancez une nouvelle analyse. Pour garder une trace d’une analyse, exportez le rapport.
+- Si les données sont actualisées après l’analyse, le bandeau l’indique : « pas à jour : les données ont été actualisées depuis cette analyse ». Lancez une nouvelle analyse pour mettre à jour les textes d’Alice.
 - Un rapport exporté indique la date des données. S’il n’est plus à jour, relancez l’analyse.
 
 ## Voir aussi
