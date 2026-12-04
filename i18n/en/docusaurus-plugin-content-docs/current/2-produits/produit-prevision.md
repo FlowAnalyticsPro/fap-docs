@@ -89,4 +89,4 @@ Example: in figure 18, the team has an 85 % chance of completing at least 61 iss
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) — Forecast card · [2.5 The charts](./produit-graphiques.md) — Throughput Run · 2.8 The 360 Analysis
+[2.4 The dashboards](./produit-tableaux-de-bord.md) — Forecast card · [2.5 The charts](./produit-graphiques.md) — Throughput Run · [2.8 The 360 Analysis](./produit-analyse-360.md)

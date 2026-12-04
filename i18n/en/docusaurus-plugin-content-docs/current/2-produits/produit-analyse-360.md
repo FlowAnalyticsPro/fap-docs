@@ -5,6 +5,7 @@ title: "2.8 The 360 Analysis"
 sidebar_label: "2.8 The 360 Analysis"
 sidebar_position: 8
 guide_version: "8.1"
+video: HDYD18-yRg8
 ---
 
 ## What this screen is for

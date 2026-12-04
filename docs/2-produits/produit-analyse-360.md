@@ -5,6 +5,7 @@ title: "2.8 L’Analyse 360"
 sidebar_label: "2.8 L’Analyse 360"
 sidebar_position: 8
 guide_version: "8.1"
+video: RTX6ao_vnCY
 ---
 
 ## À quoi sert cet écran
