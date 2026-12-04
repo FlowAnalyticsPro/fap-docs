@@ -38,7 +38,7 @@ En-tête du produit › Analyse 360.
 
 ## Ce que vous pouvez faire
 
-- **Lancer l’analyse d’Alice** : cliquez sur Lancer la première analyse. Alice rédige le rapport partie par partie ; le bandeau indique l’avancement, par exemple « Alice rédige l’analyse : 2 sections sur 15 ». Les chiffres restent consultables pendant ce temps.
+- **Lancer l’analyse d’Alice** : cliquez sur Lancer la première analyse. Dans la fenêtre qui s’ouvre, vous pouvez donner un contexte à Alice (facultatif, sans donnée confidentielle), puis cliquez sur Analyse IA. Alice rédige le rapport partie par partie ; le bandeau indique l’avancement, par exemple « Alice rédige l’analyse : 2 sections sur 15 ». Les chiffres restent consultables pendant ce temps.
 - **Relancer l’analyse**, après une mise à jour des données : cliquez sur Nouvelle analyse.
 - **Aller directement à une partie** : cliquez sur son nom dans la barre de navigation.
 - **Lire l’analyse d’une dimension** : dans la Vue 360, cliquez sur Lire l’analyse d’Alice sous une carte ; Masquer l’analyse d’Alice la referme.
