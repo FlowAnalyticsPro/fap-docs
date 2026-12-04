@@ -89,4 +89,4 @@ Exemple : sur la figure 18, l’équipe a 85 % de chances de terminer au moins 6
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prévision · [2.5 Les graphiques](./produit-graphiques.md) — Suivi du débit · 2.8 L’Analyse 360
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prévision · [2.5 Les graphiques](./produit-graphiques.md) — Suivi du débit · [2.8 L’Analyse 360](./produit-analyse-360.md)
