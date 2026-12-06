@@ -37,11 +37,12 @@ En-tête du produit › Graphiques › Suivi du débit.
 | Les barres | Le nombre de tickets terminés à chaque période. Chaque barre est découpée selon Grouper par, par exemple par type de ticket. |
 | La courbe Moyenne | Le débit moyen par période, depuis la première période affichée. Elle se stabilise à mesure que les périodes s’ajoutent. |
 | Les lignes 25 %, 50 %, 75 %, 85 % et 98 % | Les centiles du débit, avec leur valeur en tickets. Par exemple, « 85 % (36 tickets) » : 85 % des périodes ont livré 36 tickets ou moins. |
-| Les lignes LCL et UCL | Les limites de contrôle, basse et haute. |
-| Les lignes LNPL et UNPL | Les limites naturelles du processus, basse et haute. |
+| Les lignes LCL et UCL | Les limites de contrôle, basse et haute : la plage dans laquelle le débit varie normalement. |
+| Les lignes LNPL et UNPL | Les limites naturelles du processus, basse et haute, calculées à partir des écarts d’une période à l’autre. Une période au-delà mérite qu’on en cherche la cause. |
 | La légende | Chaque élément du graphique, avec sa valeur en tickets pour les lignes. |
-| La barre de navigation | Au-dessus du graphique, un aperçu de toute la période. |
-| Le type de distribution | Sous le graphique, par exemple « Distribution Thin-Tailed ». |
+| La barre de navigation | Au-dessus du graphique, un aperçu de toute la période, avec une poignée à chaque extrémité. |
+| Le type de distribution | Sous le graphique : « Distribution Thin-Tailed » quand les périodes exceptionnelles restent proches des périodes habituelles, ce qui rend la prévision fiable ; une distribution à queue épaisse signale des écarts rares mais forts. |
+| Le panneau de filtres | À gauche : Période, Cycle, Débit par, Étape, Grouper par, puis les filtres communs à tous les graphiques. |
 
 ## Ce que vous pouvez faire {#ce-que-vous-pouvez-faire}
 
@@ -50,6 +51,8 @@ Les filtres, la liste des tickets d’une barre, le tableau et l’analyse d’A
 - **Choisir le cycle** : la durée de chaque période, par exemple hebdomadaire, toutes les 2 semaines ou mensuel.
 - **Choisir l’étape de fin** : avec Débit par et Étape, indiquez l’étape à partir de laquelle un ticket est compté comme terminé, par exemple Done.
 - **Découper les barres** : avec Grouper par, par exemple par type de ticket.
+- **Zoomer sur une partie de la période** : faites glisser les poignées de la barre de navigation.
+- **Lire une définition** : survolez le ⓘ devant le titre du graphique ou à côté du type de distribution.
 
 ## Comment le lire {#comment-le-lire}
 
@@ -84,7 +87,17 @@ Comparez des périodes comparables : la dernière période est souvent incomplè
 
 ## L’analyse d’Alice {#lanalyse-dalice}
 
-{/* À compléter d’après les captures : ce qu’Alice analyse pour ce graphique, exemple réel anonymisé, usage avec les signaux. */}
+Sur ce graphique, Alice analyse :
+
+- le niveau du débit et sa tendance, période après période ;
+- sa régularité : l’écart entre les centiles, le type de distribution ;
+- les périodes exceptionnelles, au-delà des limites, et les périodes sans livraison ;
+- la composition des barres, par exemple la part des bugs ;
+- ce que ce débit permet de prévoir, et les points à discuter avec l’équipe.
+
+**Exemple.** Sur le graphique de la figure 15, débit mensuel de mai à novembre, l’analyse relève un débit habituel autour de 21 tickets par mois, une distribution Thin-Tailed, donc un rythme assez prévisible, et un mois de septembre à 55 tickets, au-dessus de la limite UNPL (52). Elle invite à vérifier les tickets de septembre avant de compter ce mois dans une prévision, et rappelle que novembre est encore en cours.
+
+**Comment s’en servir.** Partez des signaux de l’analyse et confrontez-les au tableau [Signaux à surveiller](#signaux-a-surveiller) : ouvrez la barre concernée pour voir ses tickets, puis décidez avec l’équipe s’il s’agit d’un événement ponctuel ou d’un changement durable. L’analyse porte sur la période et les filtres du moment où elle a été lancée.
 
 ## Bon à savoir {#bon-a-savoir}
 
