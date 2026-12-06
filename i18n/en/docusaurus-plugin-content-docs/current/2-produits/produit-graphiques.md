@@ -43,7 +43,7 @@ Product header › Charts.
 - **See the issues behind a figure**: click a bar. Its issues are listed on the right. Click an issue to see its details: its flow times and its path through the workflow, stage by stage.
 - **Show the values as a table**: click Table, then Chart to go back.
 - **Ask Alice for an analysis**: click Analyze with Alice. You find the latest analyses of the chart: read them, export them as HTML or PDF, or start a new analysis, adding your context if needed.
-- **Create your own charts**: click Manage. See section 2.9, Custom Charts.
+- **Create your own charts**: click Manage. See section 2.5.18 Custom charts.
 
 <figure>
 
@@ -61,4 +61,4 @@ Product header › Charts.
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · 2.10 What to know about all the charts · 2.9 Product settings — Custom Charts, Default Settings
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · 2.10 What to know about all the charts · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

@@ -47,9 +47,9 @@ En-tête du produit › Liste des tickets.
 
 ## Bon à savoir
 
-- Les temps sont calculés selon les jours ouvrés réglés pour le produit. Voir la fiche 2.9, Jours ouvrés.
+- Les temps sont calculés selon les jours ouvrés réglés pour le produit. Voir [2.9 Les réglages du produit, Jours ouvrés](./produit-reglages.md#jours-ouvres).
 - Dans la colonne Date d’échéance, un écart en rouge, par exemple « (+9 j) », signale une échéance dépassée.
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · 2.9 Réglages du produit — Jours ouvrés
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.9 Les réglages du produit — Jours ouvrés](./produit-reglages.md#jours-ouvres)

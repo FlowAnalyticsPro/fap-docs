@@ -83,7 +83,7 @@ Example: in figure 18, the team has an 85 % chance of completing at least 61 iss
 - The simulation counts issues, not their size: the more the upcoming issues look like those of the period, the more reliable it is.
 - Work added along the way, new issues or bugs, is not counted in the number to complete: keep a margin.
 - If no issue was completed over the period, the simulation cannot be computed: a message says so. With fewer than 20 issues to analyze, a warning appears.
-- The days of the simulation are working days, according to the working days set for the product: “Total Issues Completed in 62 Days” counts 62 working days. See section 2.9, Working Days.
+- The days of the simulation are working days, according to the working days set for the product: “Total Issues Completed in 62 Days” counts 62 working days. See [2.9 Product settings, Working Days](./produit-reglages.md#jours-ouvres).
 - The simulation is based on random draws: two successive computations can differ slightly, for example by one day.
 - The View selector of the dashboard has no effect on the forecast: use its own filters.
 

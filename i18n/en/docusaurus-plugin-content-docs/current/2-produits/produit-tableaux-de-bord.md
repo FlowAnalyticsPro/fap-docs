@@ -55,7 +55,7 @@ The default dashboard is provided by FAP. It cannot be modified.
 - **Set up a card**: click its gear, when it has one. For Throughput, for example, you choose the cycle: weekly, every 2 weeks, monthly…
 - **Display a chart full screen**: on a card that presents a chart, click the expand icon.
 - **Switch from How Many to When** in the Forecast card.
-- **Create your own dashboards**: click Configure to create or modify a custom dashboard. It can bring together metrics, charts, DORA Metrics of the linked view or the results of the linked assessment. See section 2.9, Custom Dashboards.
+- **Create your own dashboards**: click Configure to create or modify a custom dashboard. It can bring together metrics, charts, DORA Metrics of the linked view or the results of the linked assessment. See [2.9 Product settings, Custom Dashboards](./produit-reglages.md#tableaux-de-bord-personnalises).
 - **Change dashboard**: choose a custom dashboard in Dashboard.
 - **Update the data**: depending on the configuration of your instance, the icon next to the update date starts the update from Jira.
 - **Go to the linked items**: click Assessment or DORA Metrics.
@@ -85,4 +85,4 @@ When performance goals are defined, each card is compared with its goal. To unde
 
 ## See also
 
-[2.3 The initial configuration](./premiere-configuration.md) · [2.5 The charts](./produit-graphiques.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.7 The forecast](./produit-prevision.md) · 2.9 Product settings — Custom Dashboards, KPI's Goals
+[2.3 The initial configuration](./premiere-configuration.md) · [2.5 The charts](./produit-graphiques.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.7 The forecast](./produit-prevision.md) · [2.9 Product settings — Custom Dashboards](./produit-reglages.md#tableaux-de-bord-personnalises), [KPI’s Goals](./produit-reglages.md#objectifs-de-performance)
