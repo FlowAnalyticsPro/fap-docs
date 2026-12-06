@@ -5,6 +5,7 @@ title: "2.9 Product settings"
 sidebar_label: "2.9 Product settings"
 sidebar_position: 9
 guide_version: "8.1"
+video: C_P0xkBiYUA
 ---
 
 ## What this screen is for
