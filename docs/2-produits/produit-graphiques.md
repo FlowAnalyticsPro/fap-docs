@@ -61,4 +61,4 @@ En-tête du produit › Graphiques.
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · 2.10 Ce qu’il faut savoir sur tous les graphiques · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

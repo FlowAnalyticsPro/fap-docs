@@ -61,4 +61,4 @@ Product header › Charts.
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · 2.10 What to know about all the charts · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
