@@ -5,6 +5,7 @@ title: "2.9 Les réglages du produit"
 sidebar_label: "2.9 Les réglages du produit"
 sidebar_position: 9
 guide_version: "8.1"
+video: gtofnT2BVLg
 ---
 
 ## À quoi sert cet écran
