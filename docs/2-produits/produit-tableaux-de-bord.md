@@ -55,7 +55,7 @@ Le tableau de bord par défaut est fourni par FAP. Il ne peut pas être modifié
 - **Régler une carte** : cliquez sur sa roue dentée, quand elle en a une. Pour le Débit, par exemple, vous choisissez le cycle : hebdomadaire, toutes les 2 semaines, mensuel…
 - **Afficher un graphique en plein écran** : sur une carte qui présente un graphique, cliquez sur l’icône d’agrandissement.
 - **Passer de Combien à Quand** dans la carte Prévision.
-- **Créer vos propres tableaux de bord** : cliquez sur Configurer pour créer ou modifier un tableau de bord personnalisé. Il peut rassembler des indicateurs, des graphiques, des DORA Metrics de la vue liée ou les résultats de l’évaluation liée. Voir la fiche 2.9, Tableaux de bord personnalisés.
+- **Créer vos propres tableaux de bord** : cliquez sur Configurer pour créer ou modifier un tableau de bord personnalisé. Il peut rassembler des indicateurs, des graphiques, des DORA Metrics de la vue liée ou les résultats de l’évaluation liée. Voir [2.9 Les réglages du produit, Tableaux de bord personnalisés](./produit-reglages.md#tableaux-de-bord-personnalises).
 - **Changer de tableau de bord** : choisissez un tableau de bord personnalisé dans Tableau de bord.
 - **Mettre à jour les données** : selon la configuration de votre instance, l’icône placée à côté de la date de mise à jour lance la mise à jour depuis Jira.
 - **Aller vers les éléments liés** : cliquez sur Évaluation ou Métriques DORA.
@@ -85,4 +85,4 @@ Lorsque des objectifs de performance sont définis, chaque carte se compare à s
 
 ## Voir aussi
 
-[2.3 La première configuration](./premiere-configuration.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.7 La prévision](./produit-prevision.md) · 2.9 Réglages du produit — Tableaux de bord personnalisés, Objectifs de performance
+[2.3 La première configuration](./premiere-configuration.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.7 La prévision](./produit-prevision.md) · [2.9 Les réglages du produit — Tableaux de bord personnalisés](./produit-reglages.md#tableaux-de-bord-personnalises), [Objectifs de performance](./produit-reglages.md#objectifs-de-performance)

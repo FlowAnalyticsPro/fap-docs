@@ -81,7 +81,7 @@ Distinguez les deux sources : les chiffres, niveaux et scores sont calculés par
 ## Bon à savoir
 
 - Si Alice est désactivée pour votre instance, l’Analyse 360 affiche les chiffres, niveaux et verdict calculés par FAP, sans les textes d’analyse.
-- La dimension DORA n’est notée que si une vue DORA est liée au produit. La dimension qualité suppose qu’un type de ticket soit déclaré comme anomalie.
+- La dimension DORA n’est notée que si une vue DORA est liée au produit. La dimension qualité suppose qu’un type de ticket soit déclaré comme anomalie (voir [2.9, Types de tickets](./produit-reglages.md#types-de-tickets)).
 - Les indicateurs portent sur la période de calcul du produit. Les parties marquées « État actuel » décrivent le travail en cours à la date des données.
 - Les durées sont exprimées en jours ouvrés, selon les jours ouvrés du produit.
 - L’Analyse 360 porte sur le produit entier : le sélecteur Vue du tableau de bord ne s’y applique pas.
@@ -91,4 +91,4 @@ Distinguez les deux sources : les chiffres, niveaux et scores sont calculés par
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.7 La prévision](./produit-prevision.md) · Partie 7 — Alice · 2.9 Réglages du produit — Types de tickets
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.7 La prévision](./produit-prevision.md) · Partie 7 — Alice · [2.9 Les réglages du produit — Types de tickets](./produit-reglages.md#types-de-tickets)

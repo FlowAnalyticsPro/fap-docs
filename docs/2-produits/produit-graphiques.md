@@ -43,7 +43,7 @@ En-tête du produit › Graphiques.
 - **Voir les tickets derrière un chiffre** : cliquez sur une barre. La liste de ses tickets s’affiche à droite. Cliquez sur un ticket pour voir son détail : ses temps de flux et son parcours dans le flux, étape par étape.
 - **Afficher les valeurs en tableau** : cliquez sur Tableau, puis sur Graphique pour revenir.
 - **Demander une analyse à Alice** : cliquez sur Analyser avec Alice. Vous retrouvez les dernières analyses du graphique : lisez-les, exportez-les en HTML ou en PDF, ou lancez une nouvelle analyse en précisant si besoin votre contexte.
-- **Créer vos propres graphiques** : cliquez sur Gérer. Voir la fiche 2.9, Graphiques personnalisés.
+- **Créer vos propres graphiques** : cliquez sur Gérer. Voir la fiche 2.5.18 Graphiques personnalisés.
 
 <figure>
 
@@ -61,4 +61,4 @@ En-tête du produit › Graphiques.
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · 2.10 Ce qu’il faut savoir sur tous les graphiques · 2.9 Réglages du produit — Graphiques personnalisés, Réglages par défaut
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · 2.10 Ce qu’il faut savoir sur tous les graphiques · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

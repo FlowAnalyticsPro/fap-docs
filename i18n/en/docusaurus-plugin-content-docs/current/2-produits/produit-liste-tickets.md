@@ -47,9 +47,9 @@ Product header › Issues List.
 
 ## Good to know
 
-- Times are computed with the working days set for the product. See section 2.9, Working Days.
+- Times are computed with the working days set for the product. See [2.9 Product settings, Working Days](./produit-reglages.md#jours-ouvres).
 - In the Due Date column, a gap shown in red after the date means that the due date has passed.
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · 2.9 Product settings — Working Days
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.9 Product settings — Working Days](./produit-reglages.md#jours-ouvres)

@@ -83,7 +83,7 @@ Exemple : sur la figure 18, l’équipe a 85 % de chances de terminer au moins 6
 - La simulation compte des tickets, pas leur taille : elle est d’autant plus fiable que les tickets à venir ressemblent à ceux de la période analysée.
 - Le travail ajouté en cours de route, nouveaux tickets ou anomalies, n’est pas compté dans le nombre à terminer : gardez une marge.
 - Si aucun ticket n’a été terminé sur la période analysée, la simulation ne peut pas être calculée : un message l’indique. Avec moins de 20 tickets à analyser, un avertissement apparaît.
-- Les jours de la simulation sont des jours ouvrés, selon les jours ouvrés réglés pour le produit : « Total des tickets terminés en 62 jours » compte 62 jours ouvrés. Voir la fiche 2.9, Jours ouvrés.
+- Les jours de la simulation sont des jours ouvrés, selon les jours ouvrés réglés pour le produit : « Total des tickets terminés en 62 jours » compte 62 jours ouvrés. Voir [2.9 Les réglages du produit, Jours ouvrés](./produit-reglages.md#jours-ouvres).
 - La simulation repose sur des tirages aléatoires : deux calculs successifs peuvent différer légèrement, par exemple d’un jour.
 - Le sélecteur Vue du tableau de bord n’a aucun effet sur la prévision : utilisez ses propres filtres.
 

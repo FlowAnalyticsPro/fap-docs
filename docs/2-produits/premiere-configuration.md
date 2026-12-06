@@ -93,4 +93,4 @@ Cliquez sur Fermer. Le calcul des indicateurs démarre automatiquement et la car
 
 ## Voir aussi
 
-[2.1 Le portefeuille des produits](./portefeuille-metriques-flux-produits.md) · [2.2 Importer un produit](./importer-produit.md) · 2.9 Réglages du produit
+[2.1 Le portefeuille des produits](./portefeuille-metriques-flux-produits.md) · [2.2 Importer un produit](./importer-produit.md) · [2.9 Les réglages du produit](./produit-reglages.md)

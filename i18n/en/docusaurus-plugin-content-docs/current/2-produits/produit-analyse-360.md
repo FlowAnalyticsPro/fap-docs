@@ -81,7 +81,7 @@ Tell the two sources apart: the figures, levels and scores are calculated by FAP
 ## Good to know
 
 - If Alice is disabled for your instance, the 360 Analysis shows the figures, levels and verdict calculated by FAP, without the analysis texts.
-- The DORA dimension is only rated if a DORA view is linked to the product. The quality dimension requires an issue type to be declared as a bug.
+- The DORA dimension is only rated if a DORA view is linked to the product. The quality dimension requires at least one issue type marked Use for bugs (see [2.9, Issue Types](./produit-reglages.md#types-de-tickets)).
 - The indicators cover the product’s computation period. The parts marked “Current state” describe the work in progress at the date of the data.
 - Durations are expressed in working days, according to the working days of the product.
 - The 360 Analysis covers the whole product: the View selector of the dashboard does not apply to it.
@@ -91,4 +91,4 @@ Tell the two sources apart: the figures, levels and scores are calculated by FAP
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.5 The charts](./produit-graphiques.md) · [2.7 The forecast](./produit-prevision.md) · Part 7 — Alice · 2.9 Product settings — Issue Types
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.5 The charts](./produit-graphiques.md) · [2.7 The forecast](./produit-prevision.md) · Part 7 — Alice · [2.9 Product settings — Issue Types](./produit-reglages.md#types-de-tickets)

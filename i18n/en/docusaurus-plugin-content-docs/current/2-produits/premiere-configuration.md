@@ -93,4 +93,4 @@ Click Close. The computation of the metrics starts automatically and the product
 
 ## See also
 
-[2.1 The products portfolio](./portefeuille-metriques-flux-produits.md) · [2.2 Importing a product](./importer-produit.md) · 2.9 Product settings
+[2.1 The products portfolio](./portefeuille-metriques-flux-produits.md) · [2.2 Importing a product](./importer-produit.md) · [2.9 Product settings](./produit-reglages.md)

@@ -37,7 +37,7 @@ Choisissez votre point de départ selon ce que vous voulez suivre. Chaque étape
 ## Aller plus loin
 
 - Demander une analyse à Alice sur un graphique ou un sprint. → Partie 7.
-- Construire vos propres tableaux de bord. → Partie 2, fiche 2.9 Réglages.
+- Construire vos propres tableaux de bord. → [Partie 2, fiche 2.9 Les réglages du produit](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
 - Interroger vos données depuis Claude avec l’accès MCP. → Partie 8, fiche 8.5.
 
 ## Bon à savoir

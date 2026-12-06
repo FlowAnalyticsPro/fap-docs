@@ -37,7 +37,7 @@ Choose your starting point based on what you want to track. Each step points to 
 ## Going further
 
 - Ask Alice to analyze a chart or a sprint. → Part 7.
-- Build your own dashboards. → Part 2, section 2.9 Settings.
+- Build your own dashboards. → [Part 2, section 2.9 Product settings](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
 - Query your data from Claude with MCP access. → Part 8, section 8.5.
 
 ## Good to know
