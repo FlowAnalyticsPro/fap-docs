@@ -5,6 +5,7 @@ title: "2.5.2 Histogramme de débit"
 sidebar_label: "2.5.2 Histogramme de débit"
 sidebar_position: 5.02
 guide_version: "8.1"
+video: BPN8e6sEbZ4
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}

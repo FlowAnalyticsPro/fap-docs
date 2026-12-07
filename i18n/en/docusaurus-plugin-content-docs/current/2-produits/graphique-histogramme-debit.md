@@ -5,6 +5,7 @@ title: "2.5.2 Throughput Histogram"
 sidebar_label: "2.5.2 Throughput Histogram"
 sidebar_position: 5.02
 guide_version: "8.1"
+video: GWVzaAt7MaM
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
