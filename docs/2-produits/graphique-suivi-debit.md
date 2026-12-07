@@ -34,15 +34,15 @@ En-tête du produit › Graphiques › Suivi du débit.
 
 | Élément | Ce qu’il montre |
 | --- | --- |
-| Les barres | Le nombre de tickets terminés à chaque période. Chaque barre est découpée selon Grouper par, par exemple par type de ticket. |
+| Les barres | Le nombre de tickets terminés à chaque période. Chaque barre est découpée selon le choix de Grouper par. |
 | La courbe Moyenne | La moyenne cumulée : le débit moyen par période depuis la première période affichée. Elle se stabilise à mesure que les périodes s’ajoutent. |
-| Les lignes 25 %, 50 %, 75 %, 85 % et 98 % | Les centiles du débit, avec leur valeur en tickets. Par exemple, « 85 % (12 tickets) » : 85 % des semaines ont livré 12 tickets ou moins. |
+| Les lignes 25 %, 50 %, 75 %, 85 % et 98 % | Les centiles du débit, avec leur valeur en tickets : 85 % des périodes ont livré au plus la valeur de la ligne 85 %. |
 | Les lignes LCL et UCL | Les limites de contrôle, basse et haute : la plage dans laquelle le débit varie normalement. |
 | Les lignes LNPL et UNPL | Les limites naturelles du processus, basse et haute. Une période au-delà mérite qu’on en cherche la cause. |
 | La légende | Chaque élément du graphique, avec sa valeur en tickets pour les lignes. |
 | La barre de navigation | Au-dessus du graphique, un aperçu de toute la période. |
 | Sélection multiple | Au-dessus du graphique, l’interrupteur qui permet de lister les tickets de plusieurs périodes à la fois. |
-| Le type de distribution | Sous le graphique, par exemple « Distribution Thin-Tailed » : la variabilité du flux est maîtrisée, avec peu de valeurs extrêmes. |
+| Le type de distribution | Sous le graphique, la forme de la distribution du débit, qui indique si sa variabilité est maîtrisée. |
 | Le panneau Filtres | À gauche : Période, Cycle, Débit par, Étape, Grouper par, puis les filtres des tickets. La flèche ‹ replie le panneau. |
 
 ## Ce que vous pouvez faire {#ce-que-vous-pouvez-faire}
@@ -52,13 +52,14 @@ Les actions communes à tous les graphiques (filtrer, afficher le tableau, voir 
 - **Choisir la période** : Le mois dernier, 3 derniers mois, 6 derniers mois, Tout, ou Définir… pour choisir les dates.
 - **Choisir le cycle**, c’est-à-dire la durée de chaque barre : Quotidien, Hebdomadaire, Toutes les 2 semaines, Toutes les 3 semaines, Mensuel ou Annuel.
 - **Choisir ce qui compte comme terminé** avec Débit par :
-  - **Étape** : un ticket compte quand il atteint l’étape choisie dans la liste Étape, par exemple Done ;
+  - **Étape** : un ticket compte quand il atteint l’étape choisie dans la liste Étape ;
   - **Statut** : un ticket compte quand il atteint la catégorie choisie dans la liste Statut : À faire, En cours ou Terminé.
 - **Découper les barres** avec Grouper par : Type de tickets, Priorité, Résolution, Feature, Version, Composant ou Label.
 - **Filtrer les tickets** : Type(s) de tickets, Priorité(s), Résolution(s), Feature(s), Version(s), Composant(s), Label(s), Sprint(s) et Story Points, puis Appliquer. RÀZ filtres revient aux valeurs par défaut.
 - **Lire le détail d’une barre** : survolez-la pour voir son nombre de tickets par groupe et la moyenne cumulée à cette date.
-- **Lister les tickets d’une période** : cliquez sur une barre. La liste s’ouvre à droite avec son nombre de tickets. Recherchez un ticket par sa clé, son résumé ou sa feature, filtrez par type d’un clic sur Bug, Story ou Task, triez en cliquant sur un en-tête de colonne, et choisissez les colonnes avec Colonnes : temps de cycle, date de fin, type, temps de traversée, temps de réaction, efficience, blocage, priorité, feature, Story Points. Les icônes en haut de la liste la placent à côté du graphique ou dans une fenêtre que vous pouvez déplacer.
-- **Lister les tickets de plusieurs périodes** : activez Sélection multiple, puis Maj + clic sur d’autres barres. La liste indique par exemple « 2 semaines sélectionnées » et regroupe les tickets par période.
+- **Lister les tickets d’une période** : cliquez sur une barre. La liste s’ouvre à droite. Vous pouvez y rechercher un ticket, filtrer par type, trier chaque colonne et choisir les colonnes affichées avec Colonnes. Les icônes en haut de la liste la placent à côté du graphique ou dans une fenêtre que vous pouvez déplacer.
+- **Voir le détail d’un ticket** : cliquez sur un ticket de la liste pour ouvrir sa fiche détaillée. Un bouton ouvre le ticket dans Jira.
+- **Lister les tickets de plusieurs périodes** : activez Sélection multiple, puis Maj + clic sur d’autres barres. La liste indique le nombre de périodes sélectionnées et regroupe les tickets par période.
 - **Comprendre le type de distribution** : cliquez sur le ⓘ à côté. Une fenêtre en explique les impacts et les actions recommandées.
 - **Exporter le graphique** : le bouton … propose Image, Data et Imprimer ; l’icône voisine affiche le graphique en plein écran.
 
@@ -76,7 +77,7 @@ Lisez le graphique de gauche à droite, en quatre temps :
 1. **Le niveau** : la ligne 50 % donne le débit habituel de l’équipe, la courbe Moyenne sa tendance.
 2. **La régularité** : la plupart des barres tiennent-elles entre les lignes 25 % et 85 % ? Plus l’écart entre ces deux lignes est faible, plus le rythme est prévisible.
 3. **Les exceptions** : une barre au-delà des limites (UNPL, UCL) ou à zéro n’est pas une variation ordinaire. Cherchez-en la cause avant d’en tirer une tendance.
-4. **La composition** : avec Grouper par, regardez ce qui remplit les barres, par exemple la part des bugs.
+4. **La composition** : avec Grouper par, regardez ce qui remplit les barres et comment cette composition évolue.
 
 Comparez des périodes comparables : la dernière période est souvent incomplète, puisqu’elle est encore en cours.
 
@@ -87,7 +88,7 @@ Comparez des périodes comparables : la dernière période est souvent incomplè
 | Le Product Owner prépare une release et doit annoncer ce qui tiendra dans le prochain trimestre. | Un débit hebdomadaire le plus souvent entre 3 et 12 tickets, avec une médiane à 6. | S’engager sur le bas de la fourchette, et confirmer la date avec [la prévision](./produit-prevision.md) plutôt qu’avec la moyenne. |
 | Deux semaines de septembre dépassent nettement les autres. | Deux barres à 17 et 19 tickets, au-dessus de la limite UNPL (16). | Les sélectionner avec Sélection multiple pour voir leurs tickets : une fermeture en masse ou un nettoyage du backlog ne reflète pas le rythme réel. |
 | L’équipe a limité son travail en cours il y a deux mois. | Les barres des dernières semaines sont plus régulières, et la moyenne se stabilise. | Le changement porte ses fruits : le garder, et le revoir en rétrospective dans quelques semaines. |
-| Les parties prenantes trouvent que « l’équipe livre moins de fonctionnalités ». | Un débit stable, mais des barres remplies surtout de Task, avec de moins en moins de Story. | Le sujet n’est pas la vitesse mais la nature du travail : en parler avec le Product Owner. |
+| Les parties prenantes trouvent que « l’équipe livre moins de fonctionnalités ». | Un débit stable, mais des barres remplies surtout de travail technique, avec de moins en moins de fonctionnalités. | Le sujet n’est pas la vitesse mais la nature du travail : en parler avec le Product Owner. |
 
 ## Signaux à surveiller {#signaux-a-surveiller}
 
@@ -98,7 +99,7 @@ Comparez des périodes comparables : la dernière période est souvent incomplè
 | Une ou plusieurs périodes à zéro | Une interruption (congés, gel des livraisons), un blocage, ou des tickets qui n’atteignent pas l’étape choisie. |
 | Une moyenne qui baisse période après période | Une baisse durable de la capacité, plus de travail invisible (support, incidents), ou des tickets plus gros. |
 | Une part de bugs qui augmente | Une dette de qualité qui prend la place du travail planifié. |
-| Une part de Story qui fond au profit des Task | Du travail technique qui retarde la valeur livrée aux utilisateurs. |
+| Une part de fonctionnalités qui fond au profit du travail technique | Du travail technique qui retarde la valeur livrée aux utilisateurs. |
 | Un débit en hausse soudaine sans changement d’équipe | Des tickets découpés plus finement, ou un changement de workflow : vérifiez les réglages avant de conclure. |
 
 ## L’analyse d’Alice {#lanalyse-dalice}
