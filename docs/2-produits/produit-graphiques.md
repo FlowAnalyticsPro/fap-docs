@@ -23,7 +23,7 @@ En-tête du produit › Graphiques.
 
 | Thème | Graphiques |
 | --- | --- |
-| Débit | Suivi du débit, Histogramme de débit |
+| Débit | [Suivi du débit](./graphique-suivi-debit.md), Histogramme de débit |
 | Temps de flux | Histogramme du temps de flux, Nuage de points du temps de flux, Évolution du temps de flux, Flux XmR, Poids des tickets vs Temps de Cycle |
 | Flux et travail en cours | Flux par étape, Flux d’efficience, Vieillissement, Flux cumulé |
 | Sprints | Sprint Burnup, Sprint Burndown, Vélocité |
