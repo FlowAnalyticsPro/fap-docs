@@ -14,5 +14,6 @@
   "produit-analyse-360",
   "produit-reglages",
   "graphique-suivi-debit",
-  "graphique-histogramme-debit"
+  "graphique-histogramme-debit",
+  "graphique-histogramme-temps-flux"
 ]
