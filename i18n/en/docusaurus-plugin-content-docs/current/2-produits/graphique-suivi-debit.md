@@ -145,4 +145,4 @@ The report can be downloaded as an HTML or PDF file.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Throughput card · [2.7 The forecast](./produit-prevision.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.2 Throughput Histogram](./graphique-histogramme-debit.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Throughput card · [2.7 The forecast](./produit-prevision.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

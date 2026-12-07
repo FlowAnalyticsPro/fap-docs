@@ -145,4 +145,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Débit · [2.7 La prévision](./produit-prevision.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.2 Histogramme de débit](./graphique-histogramme-debit.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Débit · [2.7 La prévision](./produit-prevision.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

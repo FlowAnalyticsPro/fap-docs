@@ -13,5 +13,6 @@
   "produit-prevision",
   "produit-analyse-360",
   "produit-reglages",
-  "graphique-suivi-debit"
+  "graphique-suivi-debit",
+  "graphique-histogramme-debit"
 ]
