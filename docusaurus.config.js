@@ -40,6 +40,7 @@ const config = {
           // Les fiches sont à la racine du site : /<identifiant-de-la-fiche>
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
+          sidebarItemsGenerator: require('./src/sidebar/nest-chart-pages.js'),
           breadcrumbs: true,
         },
         blog: false,
