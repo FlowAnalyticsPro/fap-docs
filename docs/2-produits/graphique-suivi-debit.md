@@ -5,6 +5,7 @@ title: "2.5.1 Suivi du débit"
 sidebar_label: "2.5.1 Suivi du débit"
 sidebar_position: 5.01
 guide_version: "8.1"
+video: 3ZrzpU78cp4
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}

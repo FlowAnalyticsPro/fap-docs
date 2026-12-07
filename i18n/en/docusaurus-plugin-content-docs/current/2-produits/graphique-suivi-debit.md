@@ -5,6 +5,7 @@ title: "2.5.1 Throughput Run"
 sidebar_label: "2.5.1 Throughput Run"
 sidebar_position: 5.01
 guide_version: "8.1"
+video: gXUyozmQlkQ
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
