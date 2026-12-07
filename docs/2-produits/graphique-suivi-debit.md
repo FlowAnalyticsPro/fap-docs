@@ -49,25 +49,32 @@ En-tête du produit › Graphiques › Suivi du débit.
 
 Les actions communes à tous les graphiques (filtrer, afficher le tableau, voir le détail d’un ticket, demander une analyse à Alice) sont décrites dans [2.5 Les graphiques](./produit-graphiques.md). Propres à ce graphique :
 
-- **Choisir la période** : Le mois dernier, 3 derniers mois, 6 derniers mois, Tout, ou Définir… pour choisir les dates.
+- **Choisir la période** : une période prédéfinie, Tout, ou Définir… pour choisir les dates.
 - **Choisir le cycle**, c’est-à-dire la durée de chaque barre : Quotidien, Hebdomadaire, Toutes les 2 semaines, Toutes les 3 semaines, Mensuel ou Annuel.
 - **Choisir ce qui compte comme terminé** avec Débit par :
   - **Étape** : un ticket compte quand il atteint l’étape choisie dans la liste Étape ;
   - **Statut** : un ticket compte quand il atteint la catégorie choisie dans la liste Statut : À faire, En cours ou Terminé.
-- **Découper les barres** avec Grouper par : Type de tickets, Priorité, Résolution, Feature, Version, Composant ou Label.
-- **Filtrer les tickets** : Type(s) de tickets, Priorité(s), Résolution(s), Feature(s), Version(s), Composant(s), Label(s), Sprint(s) et Story Points, puis Appliquer. RÀZ filtres revient aux valeurs par défaut.
+- **Découper les barres** avec Grouper par : type de tickets, priorité, résolution, feature, version, classe de service ou label, et selon le projet composant.
+- **Filtrer les tickets** : type, priorité, résolution, feature, version, classe de service, label et story points, et selon le projet composant ou sprint, puis Appliquer. RÀZ filtres revient aux valeurs par défaut.
 - **Lire le détail d’une barre** : survolez-la pour voir son nombre de tickets par groupe et la moyenne cumulée à cette date.
 - **Lister les tickets d’une période** : cliquez sur une barre. La liste s’ouvre à droite. Vous pouvez y rechercher un ticket, filtrer par type, trier chaque colonne et choisir les colonnes affichées avec Colonnes. Les icônes en haut de la liste la placent à côté du graphique ou dans une fenêtre que vous pouvez déplacer.
-- **Voir le détail d’un ticket** : cliquez sur un ticket de la liste pour ouvrir sa fiche détaillée. Un bouton ouvre le ticket dans Jira.
+- **Voir le détail d’un ticket** : cliquez sur un ticket de la liste. Sa fiche détaillée donne ses temps de traversée, de réaction et de cycle, son efficience et le temps passé à chaque étape, puis sa planification, sa classification et son suivi. Les flèches passent au ticket précédent ou suivant, et le bouton Ouvrir le ticket dans Jira l’ouvre dans Jira.
 - **Lister les tickets de plusieurs périodes** : activez Sélection multiple, puis Maj + clic sur d’autres barres. La liste indique le nombre de périodes sélectionnées et regroupe les tickets par période.
 - **Comprendre le type de distribution** : cliquez sur le ⓘ à côté. Une fenêtre en explique les impacts et les actions recommandées.
-- **Exporter le graphique** : le bouton … propose Image, Data et Imprimer ; l’icône voisine affiche le graphique en plein écran.
+- **Exporter le graphique** : le bouton … l’exporte en image (Image) ou en données (Data), ou l’imprime (Imprimer) ; l’icône voisine l’affiche en plein écran.
 
 <figure>
 
 ![Les tickets de deux semaines sélectionnées](/img/fiches/graphique-suivi-debit/figure-27.png)
 
 <figcaption>Figure 27 – Les tickets de deux semaines sélectionnées</figcaption>
+</figure>
+
+<figure>
+
+![La fiche détaillée d’un ticket](/img/fiches/graphique-suivi-debit/figure-29.png)
+
+<figcaption>Figure 29 – La fiche détaillée d’un ticket</figcaption>
 </figure>
 
 ## Comment le lire {#comment-le-lire}
@@ -114,6 +121,8 @@ Sur ce graphique, Alice produit un rapport en plusieurs parties :
 - **Composition du débit** : le type de ticket dominant, la part des bugs et son évolution.
 - **Risques identifiés**, **Recommandations** classées par priorité, **Questions pour la rétrospective** et **Limites de l’analyse**.
 
+Le rapport se télécharge en HTML ou en PDF.
+
 <figure>
 
 ![L’analyse d’Alice du Suivi du débit](/img/fiches/graphique-suivi-debit/figure-28.png)
@@ -121,7 +130,7 @@ Sur ce graphique, Alice produit un rapport en plusieurs parties :
 <figcaption>Figure 28 – L’analyse d’Alice du Suivi du débit</figcaption>
 </figure>
 
-**Exemple.** Sur le graphique de la figure 26, Alice limite son analyse aux 3 derniers mois, soit 14 semaines. Elle relève une médiane de 7 tickets par semaine et une moyenne cumulée en baisse de 17 à 8,07 tickets. Deux semaines, à 17 et 19 tickets, dépassent la limite UNPL, ici de 13 : elle y voit un effet de livraison par lots. Elle juge la prédictibilité faible (ratio P85 / P50 de 1,71) et note que les Task font 56 % du débit, avec 17 % de bugs. Elle recommande de limiter strictement le travail en cours et de rééquilibrer Stories et Tasks, et propose deux questions pour la rétrospective, dont : « Qu’est-ce qui a provoqué les livraisons massives des cycles 1 et 3 ? »
+**Exemple.** Le graphique de la figure 26 couvre toute l’année, mais aucun ticket n’y est terminé depuis juillet. Alice limite son analyse aux 3 derniers mois, soit 14 semaines : elle relève un débit nul sur toute la période et juge la prédictibilité impossible à évaluer. Elle y voit deux risques, un flux bloqué ou une étape de fin qui ne correspond pas à la fin réelle du travail, et recommande d’abord de vérifier le paramétrage du workflow, puis d’auditer le travail en cours et les blocages. Pour une analyse du rythme habituel, choisissez une période où l’équipe a livré.
 
 **Comment s’en servir.** Partez des verdicts et des cycles signalés, et confrontez-les au tableau [Signaux à surveiller](#signaux-a-surveiller). Ouvrez les barres concernées pour voir leurs tickets, puis décidez avec l’équipe s’il s’agit d’un événement ponctuel ou d’un fonctionnement durable. Les questions pour la rétrospective sont un bon point de départ pour cette discussion.
 
