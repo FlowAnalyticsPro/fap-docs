@@ -143,4 +143,4 @@ The report can be downloaded as an HTML or PDF file.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.7 The forecast](./produit-prevision.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.7 The forecast](./produit-prevision.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

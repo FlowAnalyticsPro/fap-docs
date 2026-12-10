@@ -143,4 +143,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.7 La prévision](./produit-prevision.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.7 La prévision](./produit-prevision.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

@@ -24,7 +24,7 @@ Product header › Charts.
 | Topic | Charts |
 | --- | --- |
 | Throughput | [Throughput Run](./graphique-suivi-debit.md), [Throughput Histogram](./graphique-histogramme-debit.md) |
-| Flow time | Flow Time Histogram, Flow Time Scatterplot, Flow Time Evolution, Flow XmR Chart, Story Point vs Cycle Time |
+| Flow time | [Flow Time Histogram](./graphique-histogramme-temps-flux.md), Flow Time Scatterplot, Flow Time Evolution, Flow XmR Chart, Story Point vs Cycle Time |
 | Flow and work in progress | Flow Time Breakdown, Flow Efficiency, Aging, Cumulative Flow |
 | Sprints | Sprint Burnup, Sprint Burndown, Velocity |
 | Due dates | Due Date Scatterplot, Due Date Histogram |
