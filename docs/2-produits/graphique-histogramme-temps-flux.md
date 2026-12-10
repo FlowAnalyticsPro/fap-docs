@@ -60,7 +60,7 @@ Les actions communes à tous les graphiques (filtrer, afficher le tableau, deman
 - **Masquer un élément** : cliquez sur son nom dans la légende, par exemple un groupe de Grouper par ; cliquez de nouveau pour le réafficher.
 - **Zoomer sur une plage de temps de flux** : faites glisser les poignées de la barre de navigation.
 - **Lister les tickets d’une barre** : cliquez dessus. La liste s’ouvre à droite avec les tickets qui ont eu ce temps de flux. Vous pouvez y rechercher un ticket, filtrer par type, trier les colonnes, choisir les colonnes affichées avec Colonnes et détacher la liste dans une fenêtre.
-- **Voir le détail d’un ticket** : cliquez sur un ticket de la liste. Sa fiche détaillée donne ses temps de traversée, de réaction et de cycle, son efficience et son parcours étape par étape ; le bouton Ouvrir le ticket dans Jira l’ouvre dans Jira.
+- **Voir le détail d’un ticket** : cliquez sur un ticket de la liste. Sa fiche détaillée donne ses temps de traversée, de réaction et de cycle, son efficience et son parcours étape par étape ; les flèches passent au ticket précédent ou suivant, et le bouton Ouvrir le ticket dans Jira l’ouvre dans Jira.
 - **Lister les tickets de plusieurs barres** : activez Sélection multiple, puis Maj + clic sur d’autres barres. La liste indique le nombre de colonnes sélectionnées et regroupe les tickets par temps de flux.
 - **Comprendre le type de distribution** : cliquez sur le ⓘ à côté. Une fenêtre en explique les impacts et les actions recommandées.
 - **Exporter le graphique** : le bouton … l’exporte en image (Image) ou en données (Data), ou l’imprime (Imprimer) ; l’icône voisine l’affiche en plein écran.
@@ -120,6 +120,7 @@ Sur ce graphique, Alice produit un rapport en plusieurs parties :
 - **Forme de la distribution** : son type, le nombre de tickets, l’écart entre moyenne et médiane, les groupes de valeurs (clusters) et les ruptures (gaps) entre eux.
 - **Zones** : la répartition des tickets entre zone rapide (jusqu’à P25), normale (de P25 à P75) et lente (au-delà de P75), et la zone dominante.
 - **Définition du SLE** : le SLE recommandé, c’est-à-dire le délai dans lequel l’équipe termine habituellement un ticket avec une probabilité donnée, le tableau des centiles et ce qu’ils couvrent.
+- **Temps de flux par groupe**, si le graphique est groupé (par exemple par priorité) : les écarts entre groupes, les groupes le plus lent et le plus rapide au P85, et pour chaque groupe ses tickets, son P50, son P85 et sa part en zone lente.
 - **Risques identifiés**, avec leur probabilité et leur impact, **Recommandations** classées par priorité, **Questions de rétrospective** et **Limites de l’analyse**.
 
 Le rapport se télécharge en HTML ou en PDF.
@@ -143,7 +144,7 @@ Le rapport se télécharge en HTML ou en PDF.
 - Une période longue donne une distribution plus stable, mais mêle l’ancien et le nouveau fonctionnement de l’équipe. Après un changement, préférez une période récente.
 - Alice analyse au plus les 3 derniers mois : si la période du graphique est plus longue, une note le signale en tête du rapport. Ses chiffres peuvent donc différer des lignes du graphique.
 - Les valeurs proposées à l’ouverture du graphique (période, étapes, filtres) viennent des réglages par défaut du produit : voir [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut).
-- En mode Tableau, chaque colonne est un temps de flux, avec sa fréquence et son cumul en %.
+- En mode Tableau, chaque colonne est un temps de flux, avec sa fréquence et son cumul en % ; si le graphique est groupé, une ligne par groupe donne ses tickets, et un second tableau donne pour chaque groupe son nombre de tickets, sa moyenne, son P50 et son P85.
 
 ## Voir aussi {#voir-aussi}
 
