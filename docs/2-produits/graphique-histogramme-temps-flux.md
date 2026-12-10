@@ -5,6 +5,7 @@ title: "2.5.3 Histogramme du temps de flux"
 sidebar_label: "2.5.3 Histogramme du temps de flux"
 sidebar_position: 5.03
 guide_version: "8.1"
+video: GBn1wKlZw0A
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}

@@ -5,6 +5,7 @@ title: "2.5.3 Flow Time Histogram"
 sidebar_label: "2.5.3 Flow Time Histogram"
 sidebar_position: 5.03
 guide_version: "8.1"
+video: AAMVyXUnh8M
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
