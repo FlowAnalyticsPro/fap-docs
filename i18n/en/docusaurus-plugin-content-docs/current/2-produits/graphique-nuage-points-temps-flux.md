@@ -5,6 +5,7 @@ title: "2.5.4 Flow Time Scatterplot"
 sidebar_label: "2.5.4 Flow Time Scatterplot"
 sidebar_position: 5.04
 guide_version: "8.1"
+video: lzvYwxx4stU
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}

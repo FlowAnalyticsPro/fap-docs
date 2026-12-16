@@ -5,6 +5,7 @@ title: "2.5.4 Nuage de points du temps de flux"
 sidebar_label: "2.5.4 Nuage de points du temps de flux"
 sidebar_position: 5.04
 guide_version: "8.1"
+video: VphneFhuN7g
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
