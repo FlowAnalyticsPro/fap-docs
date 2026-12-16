@@ -38,7 +38,7 @@ Choisissez votre point de départ selon ce que vous voulez suivre. Chaque étape
 
 - Demander une analyse à Alice sur un graphique ou un sprint. → Partie 7.
 - Construire vos propres tableaux de bord. → [Partie 2, fiche 2.9 Les réglages du produit](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
-- Interroger vos données depuis Claude avec l’accès MCP. → Partie 8, fiche 8.5.
+- Interroger vos données depuis Claude avec l’accès MCP. → Partie 8, fiches [8.5 L’accès MCP](../8-administration/acces-mcp.md) et [8.6 Connecter Claude à FAP](../8-administration/connecter-claude.md).
 
 ## Bon à savoir
 

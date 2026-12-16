@@ -38,7 +38,7 @@ Choose your starting point based on what you want to track. Each step points to 
 
 - Ask Alice to analyze a chart or a sprint. → Part 7.
 - Build your own dashboards. → [Part 2, section 2.9 Product settings](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
-- Query your data from Claude with MCP access. → Part 8, section 8.5.
+- Query your data from Claude with MCP access. → Part 8, sections [8.5 MCP access](../8-administration/acces-mcp.md) and [8.6 Connect Claude to FAP](../8-administration/connecter-claude.md).
 
 ## Good to know
 

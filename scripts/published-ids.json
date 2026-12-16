@@ -16,5 +16,7 @@
   "graphique-suivi-debit",
   "graphique-histogramme-debit",
   "graphique-histogramme-temps-flux",
-  "graphique-nuage-points-temps-flux"
+  "graphique-nuage-points-temps-flux",
+  "acces-mcp",
+  "connecter-claude"
 ]

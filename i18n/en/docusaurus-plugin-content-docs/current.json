@@ -6,5 +6,9 @@
   "sidebar.guide.category.2 · Métriques de flux — Produits": {
     "message": "2 · Flow Metrics — Products",
     "description": "The label for category '2 · Métriques de flux — Produits' in sidebar 'guide'"
+  },
+  "sidebar.guide.category.8 · Administration de l’instance": {
+    "message": "8 · Instance administration",
+    "description": "The label for category '8 · Administration de l’instance' in sidebar 'guide'"
   }
 }
