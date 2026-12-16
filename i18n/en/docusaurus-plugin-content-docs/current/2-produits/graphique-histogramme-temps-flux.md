@@ -139,7 +139,7 @@ The report can be downloaded as HTML or PDF.
 
 ## Good to know {#bon-a-savoir}
 
-- The histogram loses the order in time: it tells how many issues had a flow time, not when they were completed. To see a trend or date a long issue, open the Flow Time Scatterplot or the Flow Time Evolution.
+- The histogram loses the order in time: it tells how many issues had a flow time, not when they were completed. To see a trend or date a long issue, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) or the Flow Time Evolution.
 - Only completed issues are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - A long period gives a more stable distribution, but mixes the team’s old and new ways of working. After a change, prefer a recent period.
@@ -149,4 +149,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.2 Throughput Histogram](./graphique-histogramme-debit.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Flow Time card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.2 Throughput Histogram](./graphique-histogramme-debit.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Flow Time card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

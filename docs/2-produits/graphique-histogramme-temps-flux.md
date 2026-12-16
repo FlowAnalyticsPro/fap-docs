@@ -139,7 +139,7 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Bon à savoir {#bon-a-savoir}
 
-- L’histogramme perd l’ordre dans le temps : il dit combien de tickets ont eu un temps de flux, pas quand ils ont été terminés. Pour voir une tendance ou dater un ticket long, ouvrez le Nuage de points du temps de flux ou l’Évolution du temps de flux.
+- L’histogramme perd l’ordre dans le temps : il dit combien de tickets ont eu un temps de flux, pas quand ils ont été terminés. Pour voir une tendance ou dater un ticket long, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) ou l’Évolution du temps de flux.
 - Seuls les tickets terminés sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
 - Les temps de flux sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Une période longue donne une distribution plus stable, mais mêle l’ancien et le nouveau fonctionnement de l’équipe. Après un changement, préférez une période récente.
@@ -149,4 +149,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.2 Histogramme de débit](./graphique-histogramme-debit.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Temps du flux · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.2 Histogramme de débit](./graphique-histogramme-debit.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Temps du flux · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
