@@ -5,6 +5,7 @@ title: "2.5.6 Carte XmR du temps de flux"
 sidebar_label: "2.5.6 Carte XmR du temps de flux"
 sidebar_position: 5.06
 guide_version: "8.1"
+video: ZFn6NiLiGAI
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}

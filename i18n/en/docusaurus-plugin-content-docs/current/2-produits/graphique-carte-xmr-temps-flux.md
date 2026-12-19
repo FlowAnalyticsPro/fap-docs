@@ -5,6 +5,7 @@ title: "2.5.6 Flow XmR Chart"
 sidebar_label: "2.5.6 Flow XmR Chart"
 sidebar_position: 5.06
 guide_version: "8.1"
+video: bEeYoUTNNuw
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
