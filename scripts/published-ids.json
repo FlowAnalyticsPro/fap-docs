@@ -18,5 +18,6 @@
   "graphique-histogramme-temps-flux",
   "graphique-nuage-points-temps-flux",
   "graphique-evolution-temps-flux",
-  "graphique-carte-xmr-temps-flux"
+  "graphique-carte-xmr-temps-flux",
+  "graphique-tendance-temps-flux"
 ]
