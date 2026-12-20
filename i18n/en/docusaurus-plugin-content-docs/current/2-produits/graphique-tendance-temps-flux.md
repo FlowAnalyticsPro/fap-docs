@@ -5,6 +5,7 @@ title: "2.5.7 Flow Time Trend"
 sidebar_label: "2.5.7 Flow Time Trend"
 sidebar_position: 5.07
 guide_version: "8.1"
+video: ho63u6Aflyo
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}

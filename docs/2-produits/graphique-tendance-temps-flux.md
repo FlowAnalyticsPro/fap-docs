@@ -5,6 +5,7 @@ title: "2.5.7 Tendance du temps de flux"
 sidebar_label: "2.5.7 Tendance du temps de flux"
 sidebar_position: 5.07
 guide_version: "8.1"
+video: N2VbI43rvPA
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
