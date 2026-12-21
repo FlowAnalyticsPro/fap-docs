@@ -5,6 +5,7 @@ title: "2.5.8 Flux par étape"
 sidebar_label: "2.5.8 Flux par étape"
 sidebar_position: 5.08
 guide_version: "8.1"
+video: BjIF5LtF18c
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
