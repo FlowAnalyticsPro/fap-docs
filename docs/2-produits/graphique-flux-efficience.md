@@ -44,11 +44,11 @@ En-tête du produit › Graphiques › Flux d’efficience.
 
 ## Ce que vous pouvez faire {#ce-que-vous-pouvez-faire}
 
-Les actions communes à tous les graphiques (filtrer, afficher le tableau, demander une analyse à Alice) sont décrites dans [2.5 Les graphiques](./produit-graphiques.md). Période et les filtres des tickets fonctionnent comme pour l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md#ce-que-vous-pouvez-faire). La liste des tickets et la fiche détaillée d’un ticket fonctionnent comme pour le [Suivi du débit](./graphique-suivi-debit.md#ce-que-vous-pouvez-faire). Propres à ce graphique :
+Les actions communes à tous les graphiques (filtrer, afficher le tableau, demander une analyse à Alice) sont décrites dans [2.5 Les graphiques](./produit-graphiques.md). La période et les filtres des tickets fonctionnent comme pour l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md#ce-que-vous-pouvez-faire). La liste des tickets et la fiche détaillée d’un ticket fonctionnent comme pour le [Suivi du débit](./graphique-suivi-debit.md#ce-que-vous-pouvez-faire). Propres à ce graphique :
 
 - **Lire le détail d’une colonne** : survolez-la pour voir combien de tickets de chaque groupe ont cette efficience.
 - **Grouper les tickets** : dans Grouper par, choisissez Type de tickets, Priorité, Résolution, Feature, Version, Composant ou Label, puis Appliquer. Vous voyez ainsi si un groupe attend plus que les autres.
-- **Zoomer sur quelques valeurs** : quand beaucoup de tickets sont à 0 % ou à 100 %, les autres colonnes deviennent minuscules. Faites glisser les poignées de la barre de navigation pour les agrandir : l’axe vertical s’adapte. Le bouton − revient à toutes les valeurs.
+- **Zoomer sur quelques valeurs** : quand beaucoup de tickets sont à 0 % ou à 100 %, les autres colonnes deviennent minuscules. Faites glisser les poignées de la barre de navigation, ou la souris sur le graphique, pour les agrandir : l’axe vertical s’adapte. Le bouton − revient à toutes les valeurs.
 - **Lister les tickets d’une colonne** : cliquez dessus. La liste s’ouvre à droite, sous la valeur d’efficience et son nombre de tickets. Elle donne pour chaque ticket son efficience, son temps de cycle et son temps de blocage ; Colonnes en ajoute d’autres, et un bouton la détache dans une fenêtre que vous pouvez déplacer.
 - **Voir le détail d’un ticket** : cliquez sur un ticket de la liste. Sa fiche détaillée donne ses temps, son efficience, son temps de blocage et son parcours étape par étape, qui montre où il a attendu ; les flèches passent au ticket précédent ou suivant, et le bouton Ouvrir le ticket dans Jira l’ouvre dans Jira.
 - **Lister les tickets de plusieurs colonnes** : activez Sélection multiple, puis Maj + clic sur d’autres colonnes. La liste indique le nombre de colonnes sélectionnées et regroupe les tickets par efficience.
@@ -113,7 +113,7 @@ Sur ce graphique, Alice analyse la répartition des tickets selon leur efficienc
 - **Résumé** : la forme de la répartition, l’efficience médiane et un commentaire d’ensemble.
 - **Niveau d’efficience global** : un verdict, la position de la médiane (P50) parmi cinq zones, de critique à excellent, et les centiles P50, P75, P85 et P95, avec leur interprétation.
 - **Distribution de l’efficience** : le nombre de tickets par valeur d’efficience et les regroupements notables.
-- **Part par zone d’efficience** : le nombre et la part des tickets dans chaque zone : critique (0 à 24 %), faible (25 à 49 %), normale (50 à 74 %), bon (75 à 85 %) et excellent (86 % et plus).
+- **Part par zone d’efficience** : le nombre et la part des tickets dans chacune des cinq zones. Le tableau donne les seuils de chaque zone, qui peuvent changer d’une analyse à l’autre.
 - **Comparaison par type de ticket** : pour chaque type, sa médiane estimée et ses tickets en zone critique et en zone excellente.
 - **Valeurs extrêmes** : les tickets à 0 % (toujours en attente) et à 100 % (jamais en attente).
 - **Principal levier d’amélioration**, **Risques identifiés**, avec leur probabilité et leur impact, **Recommandations** classées par priorité, avec leur impact attendu, **Questions de rétrospective** et **Limites de l’analyse**.
