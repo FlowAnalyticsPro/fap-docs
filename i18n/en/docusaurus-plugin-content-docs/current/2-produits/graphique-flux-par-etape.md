@@ -12,7 +12,7 @@ video: PfeFZAOuvws
 
 The Flow Time Breakdown shows the time that the issues finished over the period spend in each step of the workflow. For each step, a column gives the 25 %, 50 %, 75 %, 85 % and 98 % percentiles and the average of this time; the waiting steps are marked. A second chart, Share of time blocked, by step, gives for each step the share of its time spent blocked. Together, they answer two questions: in which step is the time lost, and is this step working, waiting or blocked?
 
-It complements the other flow time charts: the [Flow Time Histogram](./graphique-histogramme-temps-flux.md) and the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) show the flow time from end to end, issue by issue; the [Flow Time Trend](./graphique-tendance-temps-flux.md) follows how it evolves cycle after cycle. The Flow Time Breakdown splits this time by step to point to the bottleneck. The Flow Efficiency chart, for its part, compares active work time with total time.
+It complements the other flow time charts: the [Flow Time Histogram](./graphique-histogramme-temps-flux.md) and the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) show the flow time from end to end, issue by issue; the [Flow Time Trend](./graphique-tendance-temps-flux.md) follows how it evolves cycle after cycle. The Flow Time Breakdown splits this time by step to point to the bottleneck. The [Flow Efficiency](./graphique-flux-efficience.md) chart, for its part, compares active work time with total time.
 
 ## Who it is for {#pour-qui}
 
@@ -171,4 +171,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.5.9 Flow Efficiency](./graphique-flux-efficience.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

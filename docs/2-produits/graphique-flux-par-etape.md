@@ -12,7 +12,7 @@ video: BjIF5LtF18c
 
 Le Flux par étape montre le temps que passent dans chaque étape du flux d’activité les tickets terminés sur la période. Pour chaque étape, une colonne donne les centiles 25 %, 50 %, 75 %, 85 % et 98 % et la moyenne de ce temps ; les étapes d’attente sont signalées. Un second graphique, Part du temps bloquée, par étape, donne pour chaque étape la part de son temps passée bloquée. Ensemble, ils répondent à deux questions : dans quelle étape le temps se perd-il, et cette étape travaille-t-elle, attend-elle ou est-elle bloquée ?
 
-Il complète les autres graphiques du temps de flux : l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) et le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) montrent le temps de flux de bout en bout, ticket par ticket ; la [Tendance du temps de flux](./graphique-tendance-temps-flux.md) suit son évolution cycle après cycle. Le Flux par étape découpe ce temps selon les étapes pour désigner le goulot d’étranglement. Le Flux d’efficience, lui, rapporte le temps de travail actif au temps total.
+Il complète les autres graphiques du temps de flux : l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) et le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) montrent le temps de flux de bout en bout, ticket par ticket ; la [Tendance du temps de flux](./graphique-tendance-temps-flux.md) suit son évolution cycle après cycle. Le Flux par étape découpe ce temps selon les étapes pour désigner le goulot d’étranglement. Le [Flux d’efficience](./graphique-flux-efficience.md), lui, rapporte le temps de travail actif au temps total.
 
 ## Pour qui {#pour-qui}
 
@@ -171,4 +171,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.7 Tendance du temps de flux](./graphique-tendance-temps-flux.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.7 Tendance du temps de flux](./graphique-tendance-temps-flux.md) · [2.5.9 Flux d’efficience](./graphique-flux-efficience.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
