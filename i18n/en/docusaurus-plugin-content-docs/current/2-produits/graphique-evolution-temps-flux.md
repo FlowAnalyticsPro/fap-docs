@@ -130,7 +130,7 @@ The report can be downloaded as HTML or PDF.
 ## Good to know {#bon-a-savoir}
 
 - Each box sums up a month: to see the issues one by one and their date, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md); for the shape of the distribution over the whole period, the [Flow Time Histogram](./graphique-histogramme-temps-flux.md).
-- Only completed issues are counted, in the month they were completed. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only completed issues are counted, in the month they were completed. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - This chart has no Blocked time filter: to measure what blockers cost, use the Flow Time Histogram or Scatterplot.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - Alice analyzes at most the last 3 months: if the period of the chart is longer, a note says so at the top of the report. Her figures, her control limits for example, may therefore differ from those of the chart.

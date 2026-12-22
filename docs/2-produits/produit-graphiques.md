@@ -25,7 +25,7 @@ En-tête du produit › Graphiques.
 | --- | --- |
 | Débit | [Suivi du débit](./graphique-suivi-debit.md), [Histogramme de débit](./graphique-histogramme-debit.md) |
 | Temps de flux | [Histogramme du temps de flux](./graphique-histogramme-temps-flux.md), [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md), [Évolution du temps de flux](./graphique-evolution-temps-flux.md), [Tendance du temps de flux](./graphique-tendance-temps-flux.md), [Carte XmR du temps de flux](./graphique-carte-xmr-temps-flux.md), Poids des tickets vs Temps de Cycle |
-| Flux et travail en cours | [Flux par étape](./graphique-flux-par-etape.md), [Flux d’efficience](./graphique-flux-efficience.md), Vieillissement, Flux cumulé |
+| Flux et travail en cours | [Flux par étape](./graphique-flux-par-etape.md), [Flux d’efficience](./graphique-flux-efficience.md), [Vieillissement](./graphique-vieillissement.md), Flux cumulé |
 | Sprints | Sprint Burnup, Sprint Burndown, Vélocité |
 | Échéances | Nuage de points des échéances, Histogramme des échéances |
 

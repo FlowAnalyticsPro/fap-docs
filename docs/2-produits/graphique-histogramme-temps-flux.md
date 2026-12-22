@@ -140,7 +140,7 @@ Le rapport se télécharge en HTML ou en PDF.
 ## Bon à savoir {#bon-a-savoir}
 
 - L’histogramme perd l’ordre dans le temps : il dit combien de tickets ont eu un temps de flux, pas quand ils ont été terminés. Pour voir une tendance ou dater un ticket long, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) ou l’[Évolution du temps de flux](./graphique-evolution-temps-flux.md).
-- Seuls les tickets terminés sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Les temps de flux sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Une période longue donne une distribution plus stable, mais mêle l’ancien et le nouveau fonctionnement de l’équipe. Après un changement, préférez une période récente.
 - Alice analyse au plus les 3 derniers mois : si la période du graphique est plus longue, une note le signale en tête du rapport. Ses chiffres peuvent donc différer des lignes du graphique.

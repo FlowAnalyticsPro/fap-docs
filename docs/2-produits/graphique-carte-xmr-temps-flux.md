@@ -135,7 +135,7 @@ Le rapport se télécharge en HTML ou en PDF.
 
 - Les limites dépendent de la référence : changez-la, et les limites, les signaux et le nombre de tickets en signal changent aussi.
 - L’axe horizontal est le rang du ticket dans l’ordre de fin, pas une date : pour situer les tickets dans le temps, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md).
-- Seuls les tickets terminés sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Avec Temps de blocage sur Exclu, le temps de flux hors blocage est une projection : il n’alimente ni le niveau de service attendu, ni la prévision, ni les cartes du tableau de bord.
 - Les temps de flux sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Les valeurs proposées à l’ouverture du graphique (période, étapes, filtres) viennent des réglages par défaut du produit : voir [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut).

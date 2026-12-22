@@ -12,7 +12,7 @@ video: C4X8mygc4Xk
 
 Le Flux d’efficience montre comment se répartissent les tickets terminés sur la période selon leur efficience, c’est-à-dire la part de leur temps passée dans des étapes de travail actif plutôt qu’en attente. Une efficience de 40 % signifie qu’un ticket a été en travail 40 % du temps et a attendu le reste. Il répond à une question simple : nos délais viennent-ils du travail ou de l’attente ?
 
-Il complète les autres graphiques du flux : l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) et le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) montrent combien de temps prennent les tickets, sans dire de quoi ce temps est fait. Le Flux d’efficience en donne la part active. Le [Flux par étape](./graphique-flux-par-etape.md) montre ensuite dans quelles étapes se trouve l’attente. Le Vieillissement, lui, porte sur les tickets encore en cours.
+Il complète les autres graphiques du flux : l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) et le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) montrent combien de temps prennent les tickets, sans dire de quoi ce temps est fait. Le Flux d’efficience en donne la part active. Le [Flux par étape](./graphique-flux-par-etape.md) montre ensuite dans quelles étapes se trouve l’attente. Le [Vieillissement](./graphique-vieillissement.md), lui, porte sur les tickets encore en cours.
 
 ## Pour qui {#pour-qui}
 
@@ -138,7 +138,7 @@ Le rapport se télécharge en HTML ou en PDF.
 - L’efficience dépend du réglage des étapes : pour chaque étape en cours, un interrupteur indique si elle est du travail actif ou de l’attente. Voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Une attente qui se passe dans une étape active (un ticket en revue que personne ne regarde) compte comme du travail. L’efficience réelle est alors plus basse que celle affichée.
 - Une efficience basse n’est pas une faute de l’équipe : elle montre que le travail attend entre deux étapes. Viser 100 % n’a pas de sens ; suivez plutôt sa progression.
-- Seuls les tickets terminés sur la période sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sur la période sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Ce graphique n’a ni choix des étapes ni filtre Temps de blocage : l’efficience porte toujours sur le parcours entier du ticket.
 - Les temps sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Les valeurs proposées à l’ouverture du graphique (période, filtres) viennent des réglages par défaut du produit : voir [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut).
@@ -146,4 +146,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Efficience · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Efficience · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

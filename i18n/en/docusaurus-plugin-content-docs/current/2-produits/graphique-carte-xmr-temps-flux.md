@@ -135,7 +135,7 @@ The report can be downloaded as HTML or PDF.
 
 - The limits depend on the reference: change it, and the limits, the signals and the number of issues with a signal change too.
 - The horizontal axis is the rank of the issue in the order of completion, not a date: to place the issues in time, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md).
-- Only finished issues are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only finished issues are counted. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - With Blocked time set to Excluded, the flow time excluding blocked time is a projection: it feeds neither the SLE (service level expectation), nor the forecast, nor the dashboard cards.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - The values proposed when the chart opens (period, steps, filters) come from the default settings of the product: see [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut).

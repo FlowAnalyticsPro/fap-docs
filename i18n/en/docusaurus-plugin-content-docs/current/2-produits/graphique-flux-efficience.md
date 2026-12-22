@@ -12,7 +12,7 @@ video: H630Sw3OQ9M
 
 The Flow Efficiency chart shows how the issues finished over the period are spread by efficiency, that is, the share of their time spent in active work steps rather than waiting. An efficiency of 40 % means that an issue was worked on 40 % of the time and waited for the rest. It answers a simple question: do our lead times come from work or from waiting?
 
-It complements the other flow charts: the [Flow Time Histogram](./graphique-histogramme-temps-flux.md) and the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) show how long the issues take, without saying what this time is made of. The Flow Efficiency chart gives the active share of it. The [Flow Time Breakdown](./graphique-flux-par-etape.md) then shows in which steps the waiting happens. The Aging chart, for its part, covers the issues still in progress.
+It complements the other flow charts: the [Flow Time Histogram](./graphique-histogramme-temps-flux.md) and the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) show how long the issues take, without saying what this time is made of. The Flow Efficiency chart gives the active share of it. The [Flow Time Breakdown](./graphique-flux-par-etape.md) then shows in which steps the waiting happens. The [Aging](./graphique-vieillissement.md) chart, for its part, covers the issues still in progress.
 
 ## Who it is for {#pour-qui}
 
@@ -138,7 +138,7 @@ The report can be downloaded as HTML or PDF.
 - The efficiency depends on the settings of the steps: for each WIP step, a switch indicates whether it is active work or waiting. See [2.9 Product settings](./produit-reglages.md).
 - Waiting that happens in an active step (an issue in review that nobody looks at) counts as work. The real efficiency is then lower than the one shown.
 - A low efficiency is not your team’s fault: it shows that the work waits between two steps. Aiming for 100 % makes no sense; follow its progress instead.
-- Only the issues finished over the period are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only the issues finished over the period are counted. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - This chart has no choice of steps and no Blocked time filter: the efficiency always covers the whole path of the issue.
 - Times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - The values proposed when the chart opens (period, filters) come from the default settings of the product: see [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut).
@@ -146,4 +146,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Efficiency card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Efficiency card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
