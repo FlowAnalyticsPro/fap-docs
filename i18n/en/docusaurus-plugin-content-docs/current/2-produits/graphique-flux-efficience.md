@@ -5,6 +5,7 @@ title: "2.5.9 Flow Efficiency"
 sidebar_label: "2.5.9 Flow Efficiency"
 sidebar_position: 5.09
 guide_version: "8.1"
+video: H630Sw3OQ9M
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}

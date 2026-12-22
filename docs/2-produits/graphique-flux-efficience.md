@@ -5,6 +5,7 @@ title: "2.5.9 Flux d’efficience"
 sidebar_label: "2.5.9 Flux d’efficience"
 sidebar_position: 5.09
 guide_version: "8.1"
+video: C4X8mygc4Xk
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
