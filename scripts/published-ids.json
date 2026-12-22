@@ -20,5 +20,6 @@
   "graphique-evolution-temps-flux",
   "graphique-carte-xmr-temps-flux",
   "graphique-tendance-temps-flux",
-  "graphique-flux-par-etape"
+  "graphique-flux-par-etape",
+  "graphique-flux-efficience"
 ]
