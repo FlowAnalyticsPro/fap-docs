@@ -22,5 +22,6 @@
   "graphique-tendance-temps-flux",
   "graphique-flux-par-etape",
   "graphique-flux-efficience",
-  "graphique-vieillissement"
+  "graphique-vieillissement",
+  "graphique-sprint-burnup"
 ]
