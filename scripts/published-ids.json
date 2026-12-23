@@ -21,5 +21,6 @@
   "graphique-carte-xmr-temps-flux",
   "graphique-tendance-temps-flux",
   "graphique-flux-par-etape",
-  "graphique-flux-efficience"
+  "graphique-flux-efficience",
+  "graphique-vieillissement"
 ]

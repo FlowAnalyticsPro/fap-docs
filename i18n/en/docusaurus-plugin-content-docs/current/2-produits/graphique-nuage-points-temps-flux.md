@@ -136,7 +136,7 @@ The report can be downloaded as HTML or PDF.
 ## Good to know {#bon-a-savoir}
 
 - The scatterplot keeps the order in time, the histogram does not. To read the shape of the flow time distribution, open the [Flow Time Histogram](./graphique-histogramme-temps-flux.md).
-- Only completed issues are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only completed issues are counted. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - Alice analyzes at most the last 3 months: if the period of the chart is longer, a note says so at the top of the report. Her figures may therefore differ from the lines of the chart.
 - The values proposed when the chart opens (period, steps, filters) come from the default settings of the product: see [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut).
@@ -144,4 +144,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.5 Flow Time Evolution](./graphique-evolution-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Flow Time card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.5 Flow Time Evolution](./graphique-evolution-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Flow Time card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

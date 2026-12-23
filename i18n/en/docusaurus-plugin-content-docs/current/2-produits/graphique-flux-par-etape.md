@@ -162,7 +162,7 @@ The report can be downloaded as HTML or PDF.
 ## Good to know {#bon-a-savoir}
 
 - The chart measures the time spent in each step: for the flow time from end to end, issue by issue, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md); for how it evolves over time, the [Flow Time Trend](./graphique-tendance-temps-flux.md).
-- Only the issues finished over the period are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only the issues finished over the period are counted. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - The waiting steps are those that FAP considers inactive for the calculation of the efficiency. Waiting that happens in an active step (an issue in review that nobody looks at) does not show as such: a large gap between the median and the 98 % of an active step is often the sign of it.
 - With Blocked time set to Excluded, the time excluding blocked time is a projection: it feeds neither the service level expectation, nor the forecast, nor the dashboard cards.
 - Times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
@@ -171,4 +171,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.5.9 Flow Efficiency](./graphique-flux-efficience.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.3 Flow Time Histogram](./graphique-histogramme-temps-flux.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.7 Flow Time Trend](./graphique-tendance-temps-flux.md) · [2.5.9 Flow Efficiency](./graphique-flux-efficience.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

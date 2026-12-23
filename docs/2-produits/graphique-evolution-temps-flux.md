@@ -130,7 +130,7 @@ Le rapport se télécharge en HTML ou en PDF.
 ## Bon à savoir {#bon-a-savoir}
 
 - Chaque boîte résume un mois : pour voir les tickets un par un et leur date, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) ; pour la forme de la distribution sur toute la période, l’[Histogramme du temps de flux](./graphique-histogramme-temps-flux.md).
-- Seuls les tickets terminés sont comptés, dans le mois de leur fin. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sont comptés, dans le mois de leur fin. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Ce graphique n’a pas de filtre Temps de blocage : pour mesurer ce que coûtent les blocages, utilisez l’Histogramme ou le Nuage de points du temps de flux.
 - Les temps de flux sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Alice analyse au plus les 3 derniers mois : si la période du graphique est plus longue, une note le signale en tête du rapport. Ses chiffres, ses limites de contrôle par exemple, peuvent donc différer de ceux du graphique.

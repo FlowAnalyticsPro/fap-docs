@@ -132,7 +132,7 @@ The report can be downloaded as HTML or PDF.
 ## Good to know {#bon-a-savoir}
 
 - Each column sums up a cycle: to see the issues one by one and their date, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md); for the quartiles and the extremes of each month, the [Flow Time Evolution](./graphique-evolution-temps-flux.md); to know whether the process is stable, the [Flow XmR Chart](./graphique-carte-xmr-temps-flux.md).
-- Only finished issues are counted, in the cycle in which they finished. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only finished issues are counted, in the cycle in which they finished. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - With Blocked time set to Excluded, the flow time excluding blocked time is a projection: it feeds neither the service level expectation, nor the forecast, nor the dashboard cards.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - The values proposed when the chart opens (period, steps, filters) come from the default settings of the product: see [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut).

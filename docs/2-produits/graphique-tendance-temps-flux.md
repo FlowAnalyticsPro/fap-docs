@@ -132,7 +132,7 @@ Le rapport se télécharge en HTML ou en PDF.
 ## Bon à savoir {#bon-a-savoir}
 
 - Chaque colonne résume un cycle : pour voir les tickets un par un et leur date, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) ; pour les quartiles et les extrêmes de chaque mois, l’[Évolution du temps de flux](./graphique-evolution-temps-flux.md) ; pour savoir si le processus est stable, la [Carte XmR du temps de flux](./graphique-carte-xmr-temps-flux.md).
-- Seuls les tickets terminés sont comptés, dans le cycle de leur fin. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sont comptés, dans le cycle de leur fin. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Avec Temps de blocage sur Exclu, le temps de flux hors blocage est une projection : il n’alimente ni le niveau de service attendu, ni la prévision, ni les cartes du tableau de bord.
 - Les temps de flux sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
 - Les valeurs proposées à l’ouverture du graphique (période, étapes, filtres) viennent des réglages par défaut du produit : voir [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut).

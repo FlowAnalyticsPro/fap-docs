@@ -162,7 +162,7 @@ Le rapport se télécharge en HTML ou en PDF.
 ## Bon à savoir {#bon-a-savoir}
 
 - Le graphique mesure le temps passé dans chaque étape : pour le temps de flux de bout en bout, ticket par ticket, ouvrez le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) ; pour son évolution dans le temps, la [Tendance du temps de flux](./graphique-tendance-temps-flux.md).
-- Seuls les tickets terminés sur la période sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le Vieillissement.
+- Seuls les tickets terminés sur la période sont comptés. Un ticket en cours depuis longtemps n’apparaît pas encore : suivez-le avec le [Vieillissement](./graphique-vieillissement.md).
 - Les étapes d’attente sont celles que FAP considère comme inactives pour le calcul de l’efficience. Une attente qui se passe dans une étape active (un ticket en revue que personne ne regarde) n’y apparaît pas comme telle : un grand écart entre la médiane et le 98 % d’une étape active en est souvent le signe.
 - Avec Temps de blocage sur Exclu, le temps hors blocage est une projection : il n’alimente ni le niveau de service attendu, ni la prévision, ni les cartes du tableau de bord.
 - Les temps sont comptés en jours ouvrés, selon le calendrier du produit : voir [2.9 Les réglages du produit](./produit-reglages.md).
@@ -171,4 +171,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.7 Tendance du temps de flux](./graphique-tendance-temps-flux.md) · [2.5.9 Flux d’efficience](./graphique-flux-efficience.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.3 Histogramme du temps de flux](./graphique-histogramme-temps-flux.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.7 Tendance du temps de flux](./graphique-tendance-temps-flux.md) · [2.5.9 Flux d’efficience](./graphique-flux-efficience.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)

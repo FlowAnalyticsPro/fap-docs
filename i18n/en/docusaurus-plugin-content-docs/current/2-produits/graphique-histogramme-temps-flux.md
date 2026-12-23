@@ -140,7 +140,7 @@ The report can be downloaded as HTML or PDF.
 ## Good to know {#bon-a-savoir}
 
 - The histogram loses the order in time: it tells how many issues had a flow time, not when they were completed. To see a trend or date a long issue, open the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) or the [Flow Time Evolution](./graphique-evolution-temps-flux.md).
-- Only completed issues are counted. An issue in progress for a long time does not appear yet: follow it with the Aging chart.
+- Only completed issues are counted. An issue in progress for a long time does not appear yet: follow it with the [Aging](./graphique-vieillissement.md) chart.
 - Flow times are counted in working days, according to the product calendar: see [2.9 Product settings](./produit-reglages.md).
 - A long period gives a more stable distribution, but mixes the team’s old and new ways of working. After a change, prefer a recent period.
 - Alice analyzes the last 3 months at most: if the chart period is longer, a note says so at the top of the report. Her figures may therefore differ from the lines of the chart.
