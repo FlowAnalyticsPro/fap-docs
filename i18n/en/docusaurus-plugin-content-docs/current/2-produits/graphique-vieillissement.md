@@ -5,6 +5,7 @@ title: "2.5.10 Aging"
 sidebar_label: "2.5.10 Aging"
 sidebar_position: 5.10
 guide_version: "8.1"
+video: tGlc0PHiGvY
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}

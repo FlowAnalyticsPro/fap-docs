@@ -5,6 +5,7 @@ title: "2.5.10 Vieillissement"
 sidebar_label: "2.5.10 Vieillissement"
 sidebar_position: 5.10
 guide_version: "8.1"
+video: r2TX_WvqYnc
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
