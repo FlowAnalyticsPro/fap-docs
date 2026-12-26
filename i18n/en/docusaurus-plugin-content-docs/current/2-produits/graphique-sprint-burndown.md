@@ -5,6 +5,7 @@ title: "2.5.12 Sprint Burndown"
 sidebar_label: "2.5.12 Sprint Burndown"
 sidebar_position: 5.12
 guide_version: "8.1"
+video: Td68CidJ87g
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
