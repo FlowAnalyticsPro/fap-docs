@@ -5,6 +5,7 @@ title: "2.5.11 Sprint Burnup"
 sidebar_label: "2.5.11 Sprint Burnup"
 sidebar_position: 5.11
 guide_version: "8.1"
+video: jC0ieL0xR9s
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
