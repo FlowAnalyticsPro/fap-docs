@@ -23,5 +23,6 @@
   "graphique-flux-par-etape",
   "graphique-flux-efficience",
   "graphique-vieillissement",
-  "graphique-sprint-burnup"
+  "graphique-sprint-burnup",
+  "graphique-sprint-burndown"
 ]

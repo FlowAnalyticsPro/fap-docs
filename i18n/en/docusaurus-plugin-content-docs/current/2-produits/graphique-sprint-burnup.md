@@ -12,7 +12,7 @@ video: bn4J6r4ldtY
 
 The Sprint Burnup shows, day after day, the work finished in a sprint and compares it with the work planned. It answers two questions: is the sprint moving fast enough to finish on time, and has its scope changed along the way?
 
-Its value is that it separates these two questions. The Sprint Burndown only shows the remaining work: when it stalls, you cannot tell whether the team has stopped progressing or work has been added. The Sprint Burnup draws the scope and the finished work as two separate curves.
+Its value is that it separates these two questions. The [Sprint Burndown](./graphique-sprint-burndown.md) only shows the remaining work: when it stalls, you cannot tell whether the team has stopped progressing or work has been added. The Sprint Burnup draws the scope and the finished work as two separate curves.
 
 The Velocity chart compares sprints with one another; the Sprint Burnup looks inside a single sprint. The [Throughput Run](./graphique-suivi-debit.md) counts the issues finished per period, regardless of what was planned. The [Aging](./graphique-vieillissement.md) chart points out the issues in progress to unblock: it is the natural complement when the sprint falls behind.
 
@@ -131,4 +131,4 @@ This chart does not offer an analysis by Alice: it has no Analyze with Alice but
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Scrum Predict. card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Scrum Predict. card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

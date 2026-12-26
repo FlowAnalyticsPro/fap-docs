@@ -12,7 +12,7 @@ video: jC0ieL0xR9s
 
 Le Sprint Burnup montre, jour après jour, le travail terminé dans un sprint et le compare au travail prévu. Il répond à deux questions : le sprint avance-t-il assez vite pour finir à temps, et son périmètre a-t-il changé en route ?
 
-Son intérêt est de séparer ces deux questions. Le Sprint Burndown ne montre que le travail restant : quand il stagne, on ne sait pas si l’équipe n’avance plus ou si du travail s’est ajouté. Le Sprint Burnup, lui, trace le périmètre et le travail terminé sur deux courbes distinctes.
+Son intérêt est de séparer ces deux questions. Le [Sprint Burndown](./graphique-sprint-burndown.md) ne montre que le travail restant : quand il stagne, on ne sait pas si l’équipe n’avance plus ou si du travail s’est ajouté. Le Sprint Burnup, lui, trace le périmètre et le travail terminé sur deux courbes distinctes.
 
 La Vélocité compare les sprints entre eux ; le Sprint Burnup regarde l’intérieur d’un seul sprint. Le [Suivi du débit](./graphique-suivi-debit.md) compte les tickets terminés par période, sans tenir compte de ce qui était prévu. Le [Vieillissement](./graphique-vieillissement.md) désigne les tickets en cours à débloquer : c’est le complément naturel quand le sprint prend du retard.
 
@@ -131,4 +131,4 @@ Ce graphique ne propose pas d’analyse d’Alice : le bouton Analyser avec Alic
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prédict. Scrum · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prédict. Scrum · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
