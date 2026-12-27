@@ -14,7 +14,7 @@ Le Sprint Burndown montre, jour après jour, le travail qui reste à faire dans 
 
 Il présente les mêmes données que le [Sprint Burnup](./graphique-sprint-burnup.md), dans l’autre sens. Le Sprint Burndown trace le travail restant : la courbe doit descendre jusqu’à zéro, et on lit directement ce qu’il reste à faire. Le Sprint Burnup trace le travail terminé : la courbe doit monter jusqu’au périmètre, et on lit directement ce que l’équipe a déjà fini. Les deux affichent le périmètre du sprint, avec la courbe Backlog.
 
-La Vélocité compare les sprints entre eux ; le Sprint Burndown regarde l’intérieur d’un seul sprint. Le [Suivi du débit](./graphique-suivi-debit.md) compte les tickets terminés par période, sans tenir compte de ce qui reste à faire. Le [Vieillissement](./graphique-vieillissement.md) désigne les tickets en cours à débloquer : c’est le complément naturel quand le travail restant ne descend plus.
+La [Vélocité](./graphique-velocite.md) compare les sprints entre eux ; le Sprint Burndown regarde l’intérieur d’un seul sprint. Le [Suivi du débit](./graphique-suivi-debit.md) compte les tickets terminés par période, sans tenir compte de ce qui reste à faire. Le [Vieillissement](./graphique-vieillissement.md) désigne les tickets en cours à débloquer : c’est le complément naturel quand le travail restant ne descend plus.
 
 ## Pour qui {#pour-qui}
 
@@ -131,4 +131,4 @@ Ce graphique ne propose pas d’analyse d’Alice : le bouton Analyser avec Alic
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prédict. Scrum · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.13 Vélocité](./graphique-velocite.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Prédict. Scrum · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
