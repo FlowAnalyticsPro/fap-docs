@@ -5,6 +5,7 @@ title: "2.5.13 Velocity"
 sidebar_label: "2.5.13 Velocity"
 sidebar_position: 5.13
 guide_version: "8.1"
+video: WXdImEwuntA
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
