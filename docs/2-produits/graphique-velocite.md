@@ -5,6 +5,7 @@ title: "2.5.13 Vélocité"
 sidebar_label: "2.5.13 Vélocité"
 sidebar_position: 5.13
 guide_version: "8.1"
+video: b56jBYVlrpw
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
