@@ -24,5 +24,6 @@
   "graphique-flux-efficience",
   "graphique-vieillissement",
   "graphique-sprint-burnup",
-  "graphique-sprint-burndown"
+  "graphique-sprint-burndown",
+  "graphique-velocite"
 ]

@@ -14,7 +14,7 @@ The Sprint Burndown shows, day after day, the work that remains to be done in a 
 
 It presents the same data as the [Sprint Burnup](./graphique-sprint-burnup.md), the other way round. The Sprint Burndown draws the remaining work: the curve must go down to zero, and you read directly what is left to do. The Sprint Burnup draws the finished work: the curve must rise to the scope, and you read directly what the team has already finished. Both show the scope of the sprint, with the Backlog curve.
 
-The Velocity chart compares sprints with one another; the Sprint Burndown looks inside a single sprint. The [Throughput Run](./graphique-suivi-debit.md) counts the issues finished per period, regardless of what remains to be done. The [Aging](./graphique-vieillissement.md) chart points out the issues in progress to unblock: it is the natural complement when the remaining work no longer goes down.
+The [Velocity](./graphique-velocite.md) chart compares sprints with one another; the Sprint Burndown looks inside a single sprint. The [Throughput Run](./graphique-suivi-debit.md) counts the issues finished per period, regardless of what remains to be done. The [Aging](./graphique-vieillissement.md) chart points out the issues in progress to unblock: it is the natural complement when the remaining work no longer goes down.
 
 ## Who it is for {#pour-qui}
 
@@ -131,4 +131,4 @@ This chart does not offer an analysis by Alice: it has no Analyze with Alice but
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Scrum Predict. card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.13 Velocity](./graphique-velocite.md) · [2.5.1 Throughput Run](./graphique-suivi-debit.md) · [2.5.10 Aging](./graphique-vieillissement.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Scrum Predict. card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
