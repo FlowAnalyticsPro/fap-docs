@@ -26,5 +26,6 @@
   "graphique-sprint-burnup",
   "graphique-sprint-burndown",
   "graphique-velocite",
-  "graphique-flux-cumule"
+  "graphique-flux-cumule",
+  "graphique-nuage-points-echeances"
 ]
