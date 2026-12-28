@@ -5,6 +5,7 @@ title: "2.5.14 Flux cumulé"
 sidebar_label: "2.5.14 Flux cumulé"
 sidebar_position: 5.14
 guide_version: "8.1"
+video: P1XnU0zn9nI
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
