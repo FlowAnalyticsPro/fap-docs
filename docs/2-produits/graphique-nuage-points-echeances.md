@@ -5,6 +5,7 @@ title: "2.5.15 Nuage de points des échéances"
 sidebar_label: "2.5.15 Nuage de points des échéances"
 sidebar_position: 5.15
 guide_version: "8.1"
+video: JFka4aMcTi4
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
