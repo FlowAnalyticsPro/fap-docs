@@ -28,5 +28,6 @@
   "graphique-velocite",
   "graphique-flux-cumule",
   "graphique-nuage-points-echeances",
-  "graphique-histogramme-echeances"
+  "graphique-histogramme-echeances",
+  "graphique-poids-tickets-temps-cycle"
 ]
