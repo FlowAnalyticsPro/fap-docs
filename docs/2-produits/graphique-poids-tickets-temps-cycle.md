@@ -64,7 +64,7 @@ Les actions communes à tous les graphiques (filtrer, afficher le tableau, deman
 - **Changer d’échelle** : passez sur Tout pour voir les tickets les plus longs, ou sur Logarithmique pour séparer les tickets courts.
 - **Mesurer l’effet des blocages** avec Temps de blocage : Exclu retire du temps de cycle le temps passé bloqué dans le flux. Un bandeau bleu compare alors la corrélation avec et sans blocage, et dit si le blocage explique l’écart. C’est une projection : elle ne change ni le SLE, ni la prévision, ni les cartes du tableau de bord.
 - **Repérer les tickets bloqués** avec Distinguer les tickets bloqués : désactivez-le pour rendre à chaque point la couleur de son type.
-- **Lire le détail d’un ticket** : survolez son point. Une bulle donne sa clé, son type, ses story points et son temps de cycle.
+- **Lire un point** : survolez-le. Une bulle donne la clé du ticket, son type, ses story points et son temps de cycle.
 - **Lister les tickets d’une valeur** : cliquez sur un point. La liste s’ouvre à droite avec tous les tickets de la même valeur, du plus long au plus court : temps de cycle, date de fin, temps bloqué dans le flux et temps hors blocage. Colonnes en ajoute d’autres, comme la priorité, l’efficience ou le temps de traversée. Les étiquettes Bug, Story et Task, avec leur nombre, filtrent la liste d’un clic. Survolez une ligne pour retrouver son point sur le graphique.
 - **Détacher la liste** : affichez-la dans une fenêtre flottante, à déplacer, agrandir ou réduire.
 - **Comparer plusieurs valeurs** : activez Sélection multiple, ou utilisez Maj + clic. La liste regroupe les tickets par valeur de story points.
