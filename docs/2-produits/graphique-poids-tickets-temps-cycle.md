@@ -63,6 +63,7 @@ Les actions communes à tous les graphiques (filtrer, afficher le tableau, deman
 - **Choisir la période** : une période prédéfinie, de La semaine dernière à 6 derniers mois, Tout, ou Définir… pour choisir les dates.
 - **Changer d’échelle** : passez sur Tout pour voir les tickets les plus longs, ou sur Logarithmique pour séparer les tickets courts.
 - **Mesurer l’effet des blocages** avec Temps de blocage : Exclu retire du temps de cycle le temps passé bloqué dans le flux. Un bandeau bleu compare alors la corrélation avec et sans blocage, et dit si le blocage explique l’écart. C’est une projection : elle ne change ni le SLE, ni la prévision, ni les cartes du tableau de bord.
+- **Regarder le temps bloqué à part** : Seul ne garde que les tickets bloqués au moins une fois pendant leur temps de cycle, et place chacun à la hauteur de son temps bloqué. Les drapeaux posés dans le backlog ne comptent pas.
 - **Repérer les tickets bloqués** avec Distinguer les tickets bloqués : désactivez-le pour rendre à chaque point la couleur de son type.
 - **Lire un point** : survolez-le. Une bulle donne la clé du ticket, son type, ses story points et son temps de cycle.
 - **Lister les tickets d’une valeur** : cliquez sur un point. La liste s’ouvre à droite avec tous les tickets de la même valeur, du plus long au plus court : temps de cycle, date de fin, temps bloqué dans le flux et temps hors blocage. Colonnes en ajoute d’autres, comme la priorité, l’efficience ou le temps de traversée. Les étiquettes Bug, Story et Task, avec leur nombre, filtrent la liste d’un clic. Survolez une ligne pour retrouver son point sur le graphique.
@@ -111,7 +112,7 @@ Les répartitions se recouvrent presque entièrement. Un ticket de 3 points a du
 
 Une valeur fait exception : 1 point. Sur 24 tickets, 22 ont tenu dans un sprint, et 85 % se terminent en 9 jours au plus. Dans cette équipe, « très petit » est une information utile ; les nuances au-dessus le sont beaucoup moins. Quant aux valeurs 20 et 21, avec deux tickets chacune, elles ne permettent aucune conclusion.
 
-Le blocage n’explique pas l’écart. Avec Temps de blocage sur Exclu, la corrélation reste à 0,44 : le blocage ne représente que 8 % du temps de cycle de la période.
+Le blocage n’explique pas l’écart. Avec Temps de blocage sur Exclu, la corrélation reste à 0,44 : le blocage ne représente que 8 % du temps de cycle de la période. Sur Seul, 18 tickets sur 186 ont été bloqués au moins une fois, et leur temps bloqué dépend peu de leurs story points.
 
 **Que faire quand la réponse est non ?**
 
