@@ -12,7 +12,7 @@ video: tGlc0PHiGvY
 
 The Aging chart shows the age of the issues still in progress, step by step, and compares it with the age finished issues had at the same place in the flow. It answers a simple question: which issues should be unblocked or finished first?
 
-The other flow charts look at the past: the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md), the [Flow Time Breakdown](./graphique-flux-par-etape.md) and the [Flow Efficiency](./graphique-flux-efficience.md) chart only count finished issues. An issue that drags on appears there only at the end, when it is too late to act. The Aging chart shows it while there is still time. The Cumulative Flow chart, for its part, follows the amount of work in each step over time, without giving the age of each issue.
+The other flow charts look at the past: the [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md), the [Flow Time Breakdown](./graphique-flux-par-etape.md) and the [Flow Efficiency](./graphique-flux-efficience.md) chart only count finished issues. An issue that drags on appears there only at the end, when it is too late to act. The Aging chart shows it while there is still time. The [Cumulative Flow](./graphique-flux-cumule.md) chart, for its part, follows the amount of work in each step over time, without giving the age of each issue.
 
 ## Who it is for {#pour-qui}
 
@@ -161,4 +161,4 @@ The report can be downloaded as HTML or PDF.
 
 ## See also {#voir-aussi}
 
-[2.5 The charts](./produit-graphiques.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.5.9 Flow Efficiency](./graphique-flux-efficience.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Aging card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.5 The charts](./produit-graphiques.md) · [2.5.4 Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flow Time Breakdown](./graphique-flux-par-etape.md) · [2.5.9 Flow Efficiency](./graphique-flux-efficience.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.5.14 Cumulative Flow](./graphique-flux-cumule.md) · [2.4 The dashboards](./produit-tableaux-de-bord.md) — Aging card · [2.6 The issues list](./produit-liste-tickets.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
