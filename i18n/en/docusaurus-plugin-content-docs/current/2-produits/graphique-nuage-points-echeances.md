@@ -5,6 +5,7 @@ title: "2.5.15 Due Date Scatterplot"
 sidebar_label: "2.5.15 Due Date Scatterplot"
 sidebar_position: 5.15
 guide_version: "8.1"
+video: 8VntBmRwwLk
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
