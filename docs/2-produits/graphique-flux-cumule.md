@@ -55,7 +55,7 @@ Les actions communes à tous les graphiques (filtrer, afficher le tableau, deman
 - **Choisir le cycle** : Quotidien, Hebdomadaire, Toutes les 2 semaines, Toutes les 3 semaines, Mensuel ou Annuel. Quotidien montre chaque mouvement ; Mensuel lisse les bandes et fait ressortir la tendance. IN moyen et OUT moyen suivent le cycle choisi.
 - **Choisir les étapes** : dans Étape(s), retirez une étape ou ajoutez-en une ; Toutes et Aucune sélectionnent ou vident la liste.
 - **Lire le détail d’une date** : survolez-la pour voir le nombre de tickets de chaque étape et la valeur des lignes IN et OUT.
-- **Zoomer sur une partie de la période** : faites glisser les poignées de la barre de navigation ; le bouton − revient à toute la période.
+- **Zoomer sur une partie de la période** : faites glisser les poignées de la barre de navigation, ou la souris sur le graphique ; le bouton − revient à toute la période.
 - **Lister les tickets d’une date** : cliquez sur le graphique à cette date. La liste s’ouvre à droite : elle donne les tickets arrivés dans une étape ce jour-là, regroupés par étape, et non tous ceux qui s’y trouvent. Elle est vide si rien n’a bougé.
 - **Lister les tickets de plusieurs dates** : activez Sélection multiple, ou utilisez Maj + clic. La liste indique le nombre de dates sélectionnées et regroupe les tickets par date et par étape.
 - **Exporter le graphique** : le bouton … l’exporte en image (PNG, JPG, SVG ou PDF) ou en données (JSON, CSV, XLSX, HTML ou PDF), ou l’imprime (Imprimer) ; l’icône voisine l’affiche en plein écran.
