@@ -27,7 +27,7 @@ Product header › Charts.
 | Flow time | [Flow Time Histogram](./graphique-histogramme-temps-flux.md), [Flow Time Scatterplot](./graphique-nuage-points-temps-flux.md), [Flow Time Evolution](./graphique-evolution-temps-flux.md), [Flow Time Trend](./graphique-tendance-temps-flux.md), [Flow XmR Chart](./graphique-carte-xmr-temps-flux.md), Story Point vs Cycle Time |
 | Flow and work in progress | [Flow Time Breakdown](./graphique-flux-par-etape.md), [Flow Efficiency](./graphique-flux-efficience.md), [Aging](./graphique-vieillissement.md), [Cumulative Flow](./graphique-flux-cumule.md) |
 | Sprints | [Sprint Burnup](./graphique-sprint-burnup.md), [Sprint Burndown](./graphique-sprint-burndown.md), [Velocity](./graphique-velocite.md) |
-| Due dates | [Due Date Scatterplot](./graphique-nuage-points-echeances.md), Due Date Histogram |
+| Due dates | [Due Date Scatterplot](./graphique-nuage-points-echeances.md), [Due Date Histogram](./graphique-histogramme-echeances.md) |
 
 <figure>
 
