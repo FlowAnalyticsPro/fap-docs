@@ -5,6 +5,7 @@ title: "2.5.14 Cumulative Flow"
 sidebar_label: "2.5.14 Cumulative Flow"
 sidebar_position: 5.14
 guide_version: "8.1"
+video: ztjepNk099I
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
