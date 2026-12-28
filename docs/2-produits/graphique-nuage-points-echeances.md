@@ -159,4 +159,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.16 Histogramme des échéances](./graphique-histogramme-echeances.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.10 Vieillissement](./graphique-vieillissement.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.5.1 Suivi du débit](./graphique-suivi-debit.md) · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
