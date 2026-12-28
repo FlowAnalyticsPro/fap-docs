@@ -5,6 +5,7 @@ title: "2.5.16 Due Date Histogram"
 sidebar_label: "2.5.16 Due Date Histogram"
 sidebar_position: 5.16
 guide_version: "8.1"
+video: CGBUMSs9sO0
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}
