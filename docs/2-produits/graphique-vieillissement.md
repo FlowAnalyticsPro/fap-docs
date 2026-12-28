@@ -12,7 +12,7 @@ video: r2TX_WvqYnc
 
 Le Vieillissement montre l’âge des tickets encore en cours, étape par étape, et le compare à celui qu’avaient les tickets terminés au même endroit du flux. Il répond à une question simple : quels tickets faut-il débloquer ou finir en premier ?
 
-Les autres graphiques du flux regardent le passé : le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md), le [Flux par étape](./graphique-flux-par-etape.md) et le [Flux d’efficience](./graphique-flux-efficience.md) ne comptent que les tickets terminés. Un ticket qui traîne n’y apparaît qu’à la fin, quand il est trop tard pour agir. Le Vieillissement le montre pendant qu’il est encore temps. Le Flux cumulé, lui, suit la quantité de travail dans chaque étape au fil du temps, sans donner l’âge de chaque ticket.
+Les autres graphiques du flux regardent le passé : le [Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md), le [Flux par étape](./graphique-flux-par-etape.md) et le [Flux d’efficience](./graphique-flux-efficience.md) ne comptent que les tickets terminés. Un ticket qui traîne n’y apparaît qu’à la fin, quand il est trop tard pour agir. Le Vieillissement le montre pendant qu’il est encore temps. Le [Flux cumulé](./graphique-flux-cumule.md), lui, suit la quantité de travail dans chaque étape au fil du temps, sans donner l’âge de chaque ticket.
 
 ## Pour qui {#pour-qui}
 
@@ -161,4 +161,4 @@ Le rapport se télécharge en HTML ou en PDF.
 
 ## Voir aussi {#voir-aussi}
 
-[2.5 Les graphiques](./produit-graphiques.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.5.9 Flux d’efficience](./graphique-flux-efficience.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Vieillissement · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
+[2.5 Les graphiques](./produit-graphiques.md) · [2.5.4 Nuage de points du temps de flux](./graphique-nuage-points-temps-flux.md) · [2.5.8 Flux par étape](./graphique-flux-par-etape.md) · [2.5.9 Flux d’efficience](./graphique-flux-efficience.md) · [2.5.11 Sprint Burnup](./graphique-sprint-burnup.md) · [2.5.12 Sprint Burndown](./graphique-sprint-burndown.md) · [2.5.14 Flux cumulé](./graphique-flux-cumule.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) — carte Vieillissement · [2.6 La liste des tickets](./produit-liste-tickets.md) · [2.9 Les réglages du produit — Réglages par défaut](./produit-reglages.md#reglages-par-defaut)
