@@ -5,6 +5,7 @@ title: "2.5.17 Story Point vs Cycle Time"
 sidebar_label: "2.5.17 Story Point vs Cycle Time"
 sidebar_position: 5.17
 guide_version: "8.1"
+video: N4JAft9dJSQ
 ---
 
 ## What this chart is for {#a-quoi-sert-ce-graphique}

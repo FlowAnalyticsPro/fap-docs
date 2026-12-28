@@ -5,6 +5,7 @@ title: "2.5.17 Poids des tickets vs Temps de Cycle"
 sidebar_label: "2.5.17 Poids des tickets vs Temps de Cycle"
 sidebar_position: 5.17
 guide_version: "8.1"
+video: VEvIKjGzi0k
 ---
 
 ## À quoi sert ce graphique {#a-quoi-sert-ce-graphique}
