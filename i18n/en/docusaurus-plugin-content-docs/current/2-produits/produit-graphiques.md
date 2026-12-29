@@ -19,7 +19,7 @@ Product header › Charts.
 ## What you see
 
 - **Flow Analytics Pro’s Charts**: the charts provided by FAP.
-- **Custom Charts**: the charts created for this product, with the Manage button.
+- **Custom Charts**: the charts created for this product, with the + New button.
 
 | Topic | Charts |
 | --- | --- |
@@ -43,7 +43,7 @@ Product header › Charts.
 - **See the issues behind a figure**: click a bar. Its issues are listed on the right. Click an issue to see its details: its flow times and its path through the workflow, stage by stage.
 - **Show the values as a table**: click Table, then Chart to go back.
 - **Ask Alice for an analysis**: click Analyze with Alice. You find the latest analyses of the chart: read them, export them as HTML or PDF, or start a new analysis, adding your context if needed.
-- **Create your own charts**: click Manage. See section [2.5.18 Custom Charts](./graphiques-personnalises.md).
+- **Create your own charts**: click + New. See section [2.5.18 Custom Charts](./graphiques-personnalises.md).
 
 <figure>
 

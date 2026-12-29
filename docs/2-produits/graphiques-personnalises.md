@@ -55,7 +55,7 @@ Les types qui conviennent le mieux portent l’étiquette Conseillé. Voir [Choi
 
 | Option | Valeur proposée | Remarque |
 | --- | --- | --- |
-| Tri | Automatique | Grisé pour les courbes et les aires empilées. |
+| Tri | Automatique | Autres choix : l’ordre du champ, les valeurs décroissantes ou les valeurs croissantes. Grisé pour les courbes et les aires empilées. |
 | Catégories affichées | 8 premières + Autres | Grisé lorsque les valeurs du champ ont un ordre, comme les étapes : les regrouper dans « Autres » casserait cet ordre. |
 | Regroupement des dates | Hebdomadaire | Ne sert que si l’un des deux champs est une date. |
 | Masquer « Aucun » | Non coché | À cocher pour retirer la catégorie « Aucun » du graphique. |

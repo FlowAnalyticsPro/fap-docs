@@ -149,7 +149,7 @@ When something goes wrong, it is the first place to check. If the product header
 
 - A change of the computation period triggers the calculation as soon as you confirm. A change of the issue types, the workflow or the working days is recalculated when you close the settings.
 - If you leave a tab without applying your changes, FAP asks you to confirm.
-- To create a custom chart, open Charts › Manage: see [2.5.18 Custom Charts](./graphiques-personnalises.md).
+- To create a custom chart, open Charts › + New: see [2.5.18 Custom Charts](./graphiques-personnalises.md).
 
 ## See also
 
