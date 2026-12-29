@@ -5,6 +5,7 @@ title: "2.5.18 Custom Charts"
 sidebar_label: "2.5.18 Custom Charts"
 sidebar_position: 5.18
 guide_version: "8.1"
+video: 7sXTd7x_Zjs
 ---
 
 ## What this screen is for {#a-quoi-sert-cet-ecran}

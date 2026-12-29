@@ -5,6 +5,7 @@ title: "2.5.18 Graphiques personnalisés"
 sidebar_label: "2.5.18 Graphiques personnalisés"
 sidebar_position: 5.18
 guide_version: "8.1"
+video: Q3jbyHm1BBk
 ---
 
 ## À quoi sert cet écran {#a-quoi-sert-cet-ecran}
