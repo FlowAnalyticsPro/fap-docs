@@ -43,7 +43,7 @@ Product header › Charts.
 - **See the issues behind a figure**: click a bar. Its issues are listed on the right. Click an issue to see its details: its flow times and its path through the workflow, stage by stage.
 - **Show the values as a table**: click Table, then Chart to go back.
 - **Ask Alice for an analysis**: click Analyze with Alice. You find the latest analyses of the chart: read them, export them as HTML or PDF, or start a new analysis, adding your context if needed.
-- **Create your own charts**: click Manage. See section 2.5.18 Custom charts.
+- **Create your own charts**: click Manage. See section [2.5.18 Custom Charts](./graphiques-personnalises.md).
 
 <figure>
 
@@ -57,8 +57,9 @@ Product header › Charts.
 - FAP keeps the last 3 Alice analyses of each chart. If Alice is disabled for your instance, you can read them but not start new ones.
 - An Alice analysis covers the period and filters in place when it was started. FAP warns you if they differ from the chart displayed.
 - The Class of Service filter only appears if its field is defined in the product settings.
+- A custom chart has neither the Table mode nor the Analyze with Alice button.
 - Each chart has its own section: what it is for, how to read it and the signals to watch.
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.5.18 Custom Charts](./graphiques-personnalises.md) · [2.9 Product settings — Default Settings](./produit-reglages.md#reglages-par-defaut)

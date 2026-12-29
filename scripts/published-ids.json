@@ -29,5 +29,6 @@
   "graphique-flux-cumule",
   "graphique-nuage-points-echeances",
   "graphique-histogramme-echeances",
-  "graphique-poids-tickets-temps-cycle"
+  "graphique-poids-tickets-temps-cycle",
+  "graphiques-personnalises"
 ]

@@ -149,8 +149,8 @@ En cas de problème, c’est le premier endroit à vérifier. Si l’en-tête du
 
 - Une modification de la période de calcul relance le calcul dès que vous confirmez. Une modification des types de tickets, du flux d’activité ou des jours ouvrés est recalculée à la fermeture des réglages.
 - Si vous quittez un onglet sans appliquer vos changements, FAP vous demande de confirmer.
-- Les graphiques personnalisés ne se créent pas dans les réglages, mais depuis Graphiques › Gérer (voir 2.5.18 Graphiques personnalisés).
+- Pour créer un graphique personnalisé, ouvrez Graphiques › + Nouveau : voir [2.5.18 Graphiques personnalisés](./graphiques-personnalises.md).
 
 ## Voir aussi
 
-[2.3 La première configuration](./premiere-configuration.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · Partie 8 — Administration, Jours ouvrés et horaires
+[2.3 La première configuration](./premiere-configuration.md) · [2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.5.18 Graphiques personnalisés](./graphiques-personnalises.md) · Partie 8 — Administration, Jours ouvrés et horaires
