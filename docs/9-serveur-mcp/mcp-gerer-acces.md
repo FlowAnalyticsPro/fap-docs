@@ -109,6 +109,8 @@ Seules les ressources auxquelles le bénéficiaire a déjà accès sont accepté
 9. Copiez la clé tout de suite : elle ne s’affiche qu’une fois.
 10. Transmettez-la à la personne par un canal sûr, par exemple un gestionnaire de mots de passe partagé. Jamais par un ticket ni un canal public.
 
+Dans l’add-on Jira, la personne suit ensuite la fiche [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md).
+
 <figure>
 
 ![La fenêtre Créer une clé d’accès MCP : mêmes champs que pour un accès distant, avec le bouton Créer la clé](/img/fiches/mcp-gerer-acces/figure-116.png)
@@ -195,4 +197,4 @@ FAP n’enregistre ni la clé secrète, ni le contenu des réponses, ni les conv
 
 ## Voir aussi {#voir-aussi}
 
-[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md)

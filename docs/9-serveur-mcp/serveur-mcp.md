@@ -37,7 +37,7 @@ La façon de connecter Claude dépend de votre édition de FAP.
 | Votre édition | Comment Claude se connecte | Ce qu’il vous faut | Votre fiche |
 | --- | --- | --- | --- |
 | Cloud | Un connecteur distant : vous vous connectez avec votre compte FAP, sans rien installer | Un accès distant à votre nom | [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) |
-| Add-on Jira (Module Jira) | L’extension pour Claude Desktop, ou le plugin pour Claude Code | Une clé MCP à votre nom | 9.4 Connecter Claude à l’add-on Jira (à venir) |
+| Add-on Jira (Module Jira) | L’extension pour Claude Desktop, ou le plugin pour Claude Code | Une clé MCP à votre nom | [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md) |
 | On-Premise | La fiche arrive. | La fiche arrive. | 9.5 Connecter Claude à FAP On-Premise (à venir) |
 
 ## Qui fait quoi {#qui-fait-quoi}
@@ -77,4 +77,4 @@ FAP propose aussi cinq analyses guidées, qui enchaînent les bons outils à vot
 
 ## Voir aussi {#voir-aussi}
 
-[1.5 Premiers pas](../1-prise-en-main/premiers-pas.md) · [2.7 La prévision](../2-produits/produit-prevision.md) · [2.8 L’Analyse 360](../2-produits/produit-analyse-360.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md)
+[1.5 Premiers pas](../1-prise-en-main/premiers-pas.md) · [2.7 La prévision](../2-produits/produit-prevision.md) · [2.8 L’Analyse 360](../2-produits/produit-analyse-360.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md)

@@ -88,6 +88,8 @@ Only the resources the beneficiary already has access to are accepted. A restric
 9. Copy the key right away: it is shown only once.
 10. Hand it over to the person through a secure channel, for example a shared password manager. Never through a ticket or a public channel.
 
+In the Jira add-on, the person then follows section [9.4 Connecting Claude to the Jira add-on](./mcp-connecter-jira.md).
+
 **In the Jira add-on**, there are three differences:
 
 - the expiration is 30 days, imposed;
@@ -146,4 +148,4 @@ FAP records neither the secret key, nor the content of the answers, nor the conv
 
 ## See also {#voir-aussi}
 
-[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.3 Connecting Claude to FAP Cloud](./mcp-connecter-cloud.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.3 Connecting Claude to FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecting Claude to the Jira add-on](./mcp-connecter-jira.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md)

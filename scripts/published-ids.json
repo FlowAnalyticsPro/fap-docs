@@ -33,5 +33,6 @@
   "graphiques-personnalises",
   "serveur-mcp",
   "mcp-gerer-acces",
-  "mcp-connecter-cloud"
+  "mcp-connecter-cloud",
+  "mcp-connecter-jira"
 ]
