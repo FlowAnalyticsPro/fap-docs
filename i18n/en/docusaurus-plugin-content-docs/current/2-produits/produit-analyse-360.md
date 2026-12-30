@@ -91,4 +91,4 @@ Tell the two sources apart: the figures, levels and scores are calculated by FAP
 
 ## See also
 
-[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.5 The charts](./produit-graphiques.md) · [2.7 The forecast](./produit-prevision.md) · Part 7 — Alice · [2.9 Product settings — Issue Types](./produit-reglages.md#types-de-tickets)
+[2.4 The dashboards](./produit-tableaux-de-bord.md) · [2.5 The charts](./produit-graphiques.md) · [2.7 The forecast](./produit-prevision.md) · Part 7 — Alice · [2.9 Product settings — Issue Types](./produit-reglages.md#types-de-tickets) · [9.1 Introducing the MCP server](../9-serveur-mcp/serveur-mcp.md)
