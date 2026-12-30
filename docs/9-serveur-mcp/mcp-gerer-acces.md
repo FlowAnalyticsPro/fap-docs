@@ -17,93 +17,173 @@ La page Accès MCP décide qui peut interroger FAP depuis Claude. Vous y activez
 
 | Édition | Chemin | Qui y a accès |
 | --- | --- | --- |
-| Cloud | Paramètres de l’instance › Accès MCP | Les rôles Admin et SuperAdmin |
-| Add-on Jira (Module Jira) | Icône Réglages, en bas de la barre latérale › Accès MCP | Les personnes qui ont la permission globale « Administrer Jira » |
+| Cloud | Icône Réglages, en bas du menu › onglet Accès MCP | Les rôles Admin et SuperAdmin |
+| Add-on Jira (Module Jira) | Icône Réglages, en bas du menu › onglet Accès MCP | Les personnes qui ont la permission globale « Administrer Jira » |
 
 Pour l’édition On-Premise, la fiche 9.5 arrive.
+
+La page a trois onglets : **Clés**, **Journal** et **Télécharger le plugin**. L’onglet Clés réunit les clés et les accès distants.
+
+<figure>
+
+![La page Accès MCP, onglet Clés : l’interrupteur, les boutons Créer une clé et Créer un accès distant, puis un accès distant et ses trois connexions](/img/fiches/mcp-gerer-acces/figure-113.png)
+
+<figcaption>Figure 113 – La page Accès MCP, avec un accès distant et ses connexions</figcaption>
+</figure>
 
 ## Activer l’accès MCP {#activer}
 
 1. Ouvrez la page Accès MCP.
-2. Activez l’interrupteur en haut de la page.
+2. Cliquez sur l’interrupteur en haut de la page.
+3. Dans la fenêtre « Activer l’accès MCP ? », cliquez sur **Activer**.
 
-L’interrupteur vaut pour toute l’instance. Le désactiver coupe aussitôt tous les accès.
+L’interrupteur vaut pour toute l’instance. Tant que l’accès MCP est désactivé, les deux boutons de création sont grisés.
+
+Pour le désactiver, cliquez de nouveau sur l’interrupteur, puis sur **Désactiver**. Tous les accès cessent aussitôt de fonctionner. Ils ne sont pas révoqués : ils fonctionnent de nouveau si vous réactivez l’accès MCP.
 
 ## Accès distant ou clé {#acces-distant-ou-cle}
 
-Votre édition décide du type d’accès à créer. Dans les deux cas, l’accès porte les droits de la personne qui l’utilise, jamais les vôtres.
+Dans les deux cas, l’accès est nominatif : il porte les droits de la personne qui l’utilise, jamais les vôtres.
 
 | | Accès distant | Clé |
 | --- | --- | --- |
-| Édition | Cloud | Add-on Jira |
-| Ce que vous transmettez | Rien : la personne se connecte avec son compte FAP | Une clé secrète, et le fichier à installer |
-| Durée | 90 jours par défaut, de 1 à 365 jours | 30 jours, imposés |
-| La personne lit ensuite | [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) | 9.4 Connecter Claude à l’add-on Jira (à venir) |
+| Éditions | Cloud | Cloud et add-on Jira |
+| Sert à | Connecter claude.ai, Claude Desktop ou Claude Code, sans rien installer | Utiliser l’extension pour Claude Desktop ou le plugin pour Claude Code |
+| Ce que vous transmettez | Rien : la personne se connecte avec son compte FAP | La clé secrète et le fichier à installer |
+| Durée | 90 jours proposés, de 1 à 365 jours | Cloud : 90 jours proposés, de 1 à 365 jours. Add-on Jira : 30 jours, imposés |
+| Nombre | Un seul accès distant actif par personne et par instance | — |
+
+**En Cloud, préférez l’accès distant** : il n’y a ni secret à transmettre, ni fichier à installer.
 
 ## Créer un accès distant (Cloud) {#creer-acces-distant}
 
-1. Sur la page Accès MCP, cliquez sur **Créer un accès distant**.
-2. Remplissez les champs, d’après le tableau ci-dessous.
-3. Validez.
-4. Prévenez la personne qu’elle peut connecter Claude.
+1. Dans l’onglet **Clés**, cliquez sur **Créer un accès distant**.
+2. Dans **Nom**, saisissez un nom qui permet de reconnaître l’accès, par exemple « Claude — Marie ».
+3. Dans **Bénéficiaire**, tapez le nom de la personne.
+4. Choisissez la personne dans la liste des membres de l’instance.
+5. Vérifiez l’**Expiration**, en jours : 90 par défaut, de 1 à 365.
+6. Cochez les **Domaines** à ouvrir : Métriques de flux, Métriques DORA, ou les deux.
+7. Si besoin, limitez l’accès : voir [Restreindre un accès](#restreindre).
+8. Cliquez sur **Créer l’accès distant**.
+9. Prévenez la personne qu’elle peut connecter Claude, avec la fiche [9.3](./mcp-connecter-cloud.md).
 
-| Champ | Ce que vous indiquez |
-| --- | --- |
-| Nom | Un nom qui permet de reconnaître l’accès, par exemple « Claude — Marie » |
-| Bénéficiaire | La personne qui utilisera l’accès. Elle doit être membre de l’instance. |
-| Expiration | 90 jours par défaut, de 1 à 365 jours |
-| Domaines | Flow Metrics, DORA Metrics, ou les deux |
-| Restrictions (facultatives) | Les projets, programmes ou vues DORA auxquels limiter l’accès |
+À l’ouverture de la fenêtre, seul le domaine Métriques de flux est coché. Pensez à cocher Métriques DORA si la personne en a besoin.
 
-Aucun secret ne s’affiche : il n’y a rien à copier ni à transmettre.
+<figure>
 
-Une personne a au plus un accès distant actif par instance. Il lui suffit pour plusieurs logiciels, par exemple claude.ai et Claude Code : chacun apparaît comme une connexion sous son accès.
+![La fenêtre Créer un accès distant : nom, bénéficiaire, expiration à 90 jours, domaines et restrictions](/img/fiches/mcp-gerer-acces/figure-114.png)
 
-## Créer une clé (add-on Jira) {#creer-cle}
+<figcaption>Figure 114 – La fenêtre Créer un accès distant</figcaption>
+</figure>
 
-1. Sur la page Accès MCP, ouvrez l’onglet **Clés**.
-2. Cliquez sur **Créer une clé**.
-3. Remplissez les champs, d’après le tableau ci-dessous.
-4. Cliquez sur **Créer la clé**.
-5. Copiez la clé tout de suite : elle ne s’affiche qu’une fois.
-6. Transmettez-la à la personne par un canal sûr, par exemple un gestionnaire de mots de passe partagé. Jamais par un ticket ni un canal public.
+Aucune clé ne s’affiche : il n’y a rien à copier ni à transmettre.
 
-| Champ | Ce que vous indiquez |
-| --- | --- |
-| Nom | Mettez-y le nom de la personne, par exemple « Claude Desktop — Marie ». La liste des clés affiche le bénéficiaire par son identifiant de compte Atlassian, pas par son nom. |
-| Bénéficiaire | Tapez le début du nom de la personne, puis choisissez-la dans la liste. L’adresse e-mail n’est pas proposée. |
-| Expiration | 30 jours, imposés |
-| Domaines | Flow Metrics, DORA Metrics, ou les deux |
-| Restrictions (facultatives) | Les projets, programmes ou vues DORA auxquels limiter la clé |
+Un seul accès distant suffit pour plusieurs logiciels, par exemple claude.ai et Claude Code : chacun apparaît sous l’accès, dans la zone Connexions.
 
-Si le bouton **Copier** ne fonctionne pas dans Jira, la clé est déjà sélectionnée : copiez-la avec Cmd+C, ou Ctrl+C sous Windows.
+## Restreindre un accès {#restreindre}
 
-Sans restriction, une clé ouvre les projets FAP dont la personne voit le projet ou le board Jira, ainsi que les programmes et les vues DORA de l’instance.
+Les restrictions sont facultatives. Elles se règlent de la même façon pour un accès distant et pour une clé, au moment de la création.
 
-La personne a aussi besoin du fichier à installer :
+1. Cochez **Limiter la clé à certaines ressources**. La liste des ressources apparaît.
+2. Cochez les projets et les programmes à ouvrir.
+
+<figure>
+
+![La fenêtre de création avec les restrictions : la case Limiter la clé à certaines ressources est cochée, la liste des projets et des programmes est affichée](/img/fiches/mcp-gerer-acces/figure-115.png)
+
+<figcaption>Figure 115 – Les restrictions : choisir les projets et les programmes</figcaption>
+</figure>
+
+Seules les ressources auxquelles le bénéficiaire a déjà accès sont acceptées. Une restriction ne donne donc jamais un droit de plus.
+
+## Créer une clé {#creer-cle}
+
+1. Dans l’onglet **Clés**, cliquez sur **Créer une clé**.
+2. Dans **Nom**, saisissez un nom qui permet de reconnaître la clé, par exemple « Claude Desktop — Marie ».
+3. Dans **Bénéficiaire**, tapez le nom de la personne.
+4. Choisissez la personne dans la liste.
+5. Vérifiez l’**Expiration**.
+6. Cochez les **Domaines** à ouvrir.
+7. Si besoin, limitez la clé : voir [Restreindre un accès](#restreindre).
+8. Cliquez sur **Créer la clé**.
+9. Copiez la clé tout de suite : elle ne s’affiche qu’une fois.
+10. Transmettez-la à la personne par un canal sûr, par exemple un gestionnaire de mots de passe partagé. Jamais par un ticket ni un canal public.
+
+<figure>
+
+![La fenêtre Créer une clé d’accès MCP : mêmes champs que pour un accès distant, avec le bouton Créer la clé](/img/fiches/mcp-gerer-acces/figure-116.png)
+
+<figcaption>Figure 116 – La fenêtre Créer une clé d’accès MCP, dans l’édition Cloud</figcaption>
+</figure>
+
+**Dans l’add-on Jira**, trois différences :
+
+- l’expiration est de 30 jours, imposés ;
+- vous cherchez le bénéficiaire parmi les utilisateurs Jira, et la liste des clés l’affiche par son identifiant de compte Atlassian. Mettez donc son nom dans le nom de la clé ;
+- si le bouton **Copier** ne fonctionne pas, la clé est déjà sélectionnée : copiez-la avec Cmd+C, ou Ctrl+C sous Windows.
+
+Sans restriction, une clé de l’add-on Jira ouvre les projets FAP dont la personne voit le projet ou le board Jira, ainsi que les programmes et les vues DORA de l’instance.
+
+## Télécharger le plugin ou l’extension {#telecharger}
+
+Ces fichiers ne servent qu’avec une clé.
 
 1. Ouvrez l’onglet **Télécharger le plugin**.
-2. Téléchargez le fichier de la ligne **Extension pour Claude Desktop**.
-3. Notez son empreinte SHA-256, affichée sur la même ligne.
-4. Remettez le fichier et l’empreinte à la personne, par un canal interne.
+2. Repérez la ligne du fichier voulu : **Plugin pour Claude Code** ou **Extension pour Claude Desktop**.
+3. Cliquez sur **Télécharger**.
+4. Notez l’empreinte SHA-256 affichée sur la même ligne : elle permet de vérifier que le fichier n’a pas été modifié.
+5. Remettez le fichier et l’empreinte à la personne, par un canal interne.
+
+<figure>
+
+![L’onglet Télécharger le plugin : la version, puis le plugin et l’extension avec leur taille, leur empreinte masquée et un bouton Télécharger](/img/fiches/mcp-gerer-acces/figure-117.png)
+
+<figcaption>Figure 117 – L’onglet Télécharger le plugin (empreintes masquées)</figcaption>
+</figure>
+
+L’onglet indique la version disponible. Il signale aussi les bénéficiaires qui ont utilisé une version plus ancienne lors de leur dernier appel : remettez-leur la nouvelle.
 
 Ces fichiers sont réservés à votre organisation : ne les publiez pas.
 
 ## Suivre et révoquer {#suivre-et-revoquer}
 
-Vous pouvez couper, à tout moment et du plus précis au plus large :
+Dans l’onglet Clés, chaque ligne indique le type (clé ou accès distant), le statut, le bénéficiaire, les domaines, les restrictions, les dates de création et d’expiration, et la dernière utilisation. Sous un accès distant, la zone **Connexions** liste les logiciels connectés.
 
-- **une connexion** : un seul logiciel, sous l’accès distant d’une personne ;
-- **un accès distant ou une clé** : tout l’accès de la personne ;
-- **l’accès MCP de l’instance** : tous les accès, avec l’interrupteur en haut de la page.
+| Vous voulez couper | Vous cliquez sur | Effet |
+| --- | --- | --- |
+| Un seul logiciel | **Révoquer la connexion**, sur sa ligne | Les autres connexions restent actives. La personne peut se reconnecter. |
+| Tout l’accès d’une personne | **Révoquer**, sur la ligne de l’accès | L’accès et toutes ses connexions s’arrêtent. C’est irréversible. |
+| Toute l’instance | L’interrupteur, en haut de la page | Tous les accès s’arrêtent, jusqu’à la réactivation. |
+
+FAP vous demande de confirmer. Après une révocation, Claude ne peut plus lire de données dès son prochain appel.
+
+<figure>
+
+![La fenêtre Révoquer cette connexion ? avec les boutons Annuler et Révoquer](/img/fiches/mcp-gerer-acces/figure-118.png)
+
+<figcaption>Figure 118 – La confirmation avant de révoquer une connexion</figcaption>
+</figure>
 
 Révoquez une clé dès qu’elle est perdue ou en cas de doute, puis créez-en une nouvelle.
 
-Surveillez aussi les dates d’expiration. Pour les clés, elles figurent dans la colonne « Expirera le » : créez la nouvelle clé avant cette date, puis révoquez l’ancienne une fois la nouvelle en place.
+Surveillez la colonne **Expirera le**. Pour remplacer une clé, créez la nouvelle avant cette date, puis révoquez l’ancienne une fois la nouvelle en place. Un accès distant étant unique par personne, révoquez d’abord l’ancien s’il est encore actif, puis créez le nouveau : la personne devra cliquer de nouveau sur **Connect** dans Claude.
 
 ## Consulter le journal {#journal}
 
-FAP enregistre chaque appel de Claude : la date, l’outil appelé, les données consultées, le résultat, l’adresse IP et le logiciel client. Seuls les administrateurs consultent ce journal, sur la page Accès MCP. Il est conservé 365 jours par défaut.
+L’onglet **Journal** enregistre les appels de Claude, les connexions autorisées et les actions d’administration, comme l’activation de l’accès MCP.
+
+<figure>
+
+![L’onglet Journal : les filtres, les boutons Filtrer, RÀZ et Exporter en CSV, puis la liste des événements](/img/fiches/mcp-gerer-acces/figure-119.png)
+
+<figcaption>Figure 119 – L’onglet Journal</figcaption>
+</figure>
+
+- **Filtrer** : choisissez une personne, une clé ou un accès distant, un outil client, un outil ou une action, un type de ressource, un résultat ou une période, puis cliquez sur **Filtrer**. **RÀZ** efface les filtres.
+- **Lire une ligne** : la date, la catégorie, le résultat, la personne, l’outil appelé, les ressources consultées et le logiciel client.
+- **Garder une copie** : cliquez sur **Exporter en CSV**. FAP télécharge le fichier `mcp-audit.csv`.
+
+Seuls les administrateurs consultent le journal. Il est conservé 365 jours par défaut et garde aussi l’adresse IP de chaque appel.
 
 FAP n’enregistre ni la clé secrète, ni le contenu des réponses, ni les conversations avec Claude.
 

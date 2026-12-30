@@ -8,7 +8,7 @@ guide_version: "8.2"
 editions: [cloud]
 ---
 
-Avec FAP Cloud, Claude se connecte à FAP par un connecteur distant. Vous n’avez ni clé, ni fichier, ni installation à gérer.
+Avec FAP Cloud, Claude se connecte à FAP par un connecteur distant. Vous n’avez ni clé, ni fichier, ni installation à gérer. C’est la façon de se connecter que nous conseillons ; FAP Cloud propose aussi une clé, voir [9.2 Accès distant ou clé](./mcp-gerer-acces.md#acces-distant-ou-cle).
 
 ## Avant de commencer {#avant-de-commencer}
 
