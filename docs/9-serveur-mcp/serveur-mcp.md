@@ -77,4 +77,4 @@ FAP propose aussi cinq analyses guidées, qui enchaînent les bons outils à vot
 
 ## Voir aussi {#voir-aussi}
 
-[1.5 Premiers pas](../1-prise-en-main/premiers-pas.md) · [2.7 La prévision](../2-produits/produit-prevision.md) · [2.8 L’Analyse 360](../2-produits/produit-analyse-360.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md)
+[1.5 Premiers pas](../1-prise-en-main/premiers-pas.md) · [2.7 La prévision](../2-produits/produit-prevision.md) · [2.8 L’Analyse 360](../2-produits/produit-analyse-360.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md) · [9.6 Utiliser FAP dans Claude](./mcp-utiliser.md) · [9.7 Sécurité et dépannage](./mcp-securite-depannage.md)

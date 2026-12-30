@@ -197,4 +197,4 @@ FAP n’enregistre ni la clé secrète, ni le contenu des réponses, ni les conv
 
 ## Voir aussi {#voir-aussi}
 
-[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.3 Connecter Claude à FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecter Claude à l’add-on Jira](./mcp-connecter-jira.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md) · [9.7 Sécurité et dépannage](./mcp-securite-depannage.md)
