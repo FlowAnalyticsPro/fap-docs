@@ -72,7 +72,7 @@ Ces réglages définissent ce qu’affichent les tableaux de bord et les graphiq
 <figcaption>Figure 10 – L’onglet Réglages par défaut</figcaption>
 </figure>
 
-Les autres onglets, tableaux de bord personnalisés, objectifs de performance et graphiques personnalisés, ne sont pas nécessaires au départ. Vous y reviendrez une fois les premiers indicateurs calculés.
+Les onglets tableaux de bord personnalisés et objectifs de performance ne sont pas nécessaires au départ. Vous y reviendrez une fois les premiers indicateurs calculés. Depuis la version 8.1, les graphiques personnalisés n’ont plus d’onglet dans les réglages : ils se créent depuis Graphiques › + Nouveau (voir [2.5.18 Graphiques personnalisés](./graphiques-personnalises.md)).
 
 ## 5. Fermer et lancer le calcul
 
