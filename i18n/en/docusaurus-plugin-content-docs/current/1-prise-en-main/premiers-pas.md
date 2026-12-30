@@ -19,7 +19,7 @@ Choose your starting point based on what you want to track. Each step points to 
 ## Tracking software delivery
 
 1. Import a DORA view from GitHub or GitLab. → Part 4, section 4.3 Importing a DORA view.
-2. Read the DORA Metrics and their performance level. → Part 4, sections 4.1 and 4.4.
+2. Read the DORA Metrics and their “Top X %” position. → Part 4, sections 4.1 and 4.4.
 3. Link the view to the same team’s product, to move from one to the other. → Part 4, section 4.7 A view’s settings.
 
 ## Assessing a team’s maturity
@@ -38,9 +38,13 @@ Choose your starting point based on what you want to track. Each step points to 
 
 - Ask Alice to analyze a chart or a sprint. → Part 7.
 - Build your own dashboards. → [Part 2, section 2.9 Product settings](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
-- Query your data from Claude with MCP access. → Part 8, section 8.5.
+- Query your data from Claude with MCP access. → Part 9, section [9.1 Introducing the MCP server](../9-serveur-mcp/serveur-mcp.md).
 
 ## Good to know
 
 - The Help › User guide link, at the bottom of the menu, will soon open this guide, in the application’s language.
 - What’s new in each version is presented on the Home page and in Help › Changelog.
+
+## See also
+
+[9.1 Introducing the MCP server](../9-serveur-mcp/serveur-mcp.md)

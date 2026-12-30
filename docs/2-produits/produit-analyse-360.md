@@ -91,4 +91,4 @@ Distinguez les deux sources : les chiffres, niveaux et scores sont calculés par
 
 ## Voir aussi
 
-[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.7 La prévision](./produit-prevision.md) · Partie 7 — Alice · [2.9 Les réglages du produit — Types de tickets](./produit-reglages.md#types-de-tickets)
+[2.4 Les tableaux de bord](./produit-tableaux-de-bord.md) · [2.5 Les graphiques](./produit-graphiques.md) · [2.7 La prévision](./produit-prevision.md) · Partie 7 — Alice · [2.9 Les réglages du produit — Types de tickets](./produit-reglages.md#types-de-tickets) · [9.1 Présentation du serveur MCP](../9-serveur-mcp/serveur-mcp.md)

@@ -19,7 +19,7 @@ Choisissez votre point de départ selon ce que vous voulez suivre. Chaque étape
 ## Suivre la livraison logicielle
 
 1. Importer une vue DORA depuis GitHub ou GitLab. → Partie 4, fiche 4.3 Importer une vue DORA.
-2. Lire les Métriques DORA et leur niveau de performance. → Partie 4, fiches 4.1 et 4.4.
+2. Lire les Métriques DORA et leur position « Top X % ». → Partie 4, fiches 4.1 et 4.4.
 3. Lier la vue au produit de la même équipe, pour passer de l’un à l’autre. → Partie 4, fiche 4.7 Les réglages d’une vue.
 
 ## Évaluer la maturité d’une équipe
@@ -38,9 +38,13 @@ Choisissez votre point de départ selon ce que vous voulez suivre. Chaque étape
 
 - Demander une analyse à Alice sur un graphique ou un sprint. → Partie 7.
 - Construire vos propres tableaux de bord. → [Partie 2, fiche 2.9 Les réglages du produit](../2-produits/produit-reglages.md#tableaux-de-bord-personnalises).
-- Interroger vos données depuis Claude avec l’accès MCP. → Partie 8, fiche 8.5.
+- Interroger vos données depuis Claude avec l’accès MCP. → Partie 9, fiche [9.1 Présentation du serveur MCP](../9-serveur-mcp/serveur-mcp.md).
 
 ## Bon à savoir
 
 - Le lien Aide › Guide utilisateur, en bas du menu, ouvrira prochainement ce guide, dans la langue de l’application.
 - Les nouveautés de chaque version sont présentées sur l’accueil et dans Aide › Changelog.
+
+## Voir aussi
+
+[9.1 Présentation du serveur MCP](../9-serveur-mcp/serveur-mcp.md)

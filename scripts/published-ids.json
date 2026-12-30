@@ -30,5 +30,8 @@
   "graphique-nuage-points-echeances",
   "graphique-histogramme-echeances",
   "graphique-poids-tickets-temps-cycle",
-  "graphiques-personnalises"
+  "graphiques-personnalises",
+  "serveur-mcp",
+  "mcp-gerer-acces",
+  "mcp-connecter-cloud"
 ]
