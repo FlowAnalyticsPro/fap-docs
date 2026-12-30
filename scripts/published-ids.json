@@ -34,5 +34,7 @@
   "serveur-mcp",
   "mcp-gerer-acces",
   "mcp-connecter-cloud",
-  "mcp-connecter-jira"
+  "mcp-connecter-jira",
+  "mcp-utiliser",
+  "mcp-securite-depannage"
 ]

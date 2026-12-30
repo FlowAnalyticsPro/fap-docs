@@ -135,4 +135,4 @@ Claude renews the connection on its own until the expiration date chosen by your
 
 ## See also {#voir-aussi}
 
-[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.2 Managing MCP access](./mcp-gerer-acces.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.2 Managing MCP access](./mcp-gerer-acces.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md) · [9.6 Using FAP in Claude](./mcp-utiliser.md) · [9.7 Security and troubleshooting](./mcp-securite-depannage.md)

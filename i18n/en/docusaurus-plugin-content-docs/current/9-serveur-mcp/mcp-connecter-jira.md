@@ -124,4 +124,4 @@ Do not paste the new key in the page of the extension already installed: it woul
 
 ## See also {#voir-aussi}
 
-[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.2 Managing MCP access](./mcp-gerer-acces.md)
+[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.2 Managing MCP access](./mcp-gerer-acces.md) · [9.6 Using FAP in Claude](./mcp-utiliser.md) · [9.7 Security and troubleshooting](./mcp-securite-depannage.md)

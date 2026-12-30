@@ -148,4 +148,4 @@ FAP records neither the secret key, nor the content of the answers, nor the conv
 
 ## See also {#voir-aussi}
 
-[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.3 Connecting Claude to FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecting Claude to the Jira add-on](./mcp-connecter-jira.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Introducing the MCP server](./serveur-mcp.md) · [9.3 Connecting Claude to FAP Cloud](./mcp-connecter-cloud.md) · [9.4 Connecting Claude to the Jira add-on](./mcp-connecter-jira.md) · [1.3 Logging in to FAP](../1-prise-en-main/se-connecter.md) · [9.7 Security and troubleshooting](./mcp-securite-depannage.md)

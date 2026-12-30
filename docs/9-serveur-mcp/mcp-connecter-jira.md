@@ -124,4 +124,4 @@ Ne collez pas la nouvelle clé dans la fiche de l’extension déjà installée 
 
 ## Voir aussi {#voir-aussi}
 
-[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md)
+[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [9.6 Utiliser FAP dans Claude](./mcp-utiliser.md) · [9.7 Sécurité et dépannage](./mcp-securite-depannage.md)

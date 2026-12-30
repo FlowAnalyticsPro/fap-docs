@@ -135,4 +135,4 @@ Claude renouvelle seul la connexion jusqu’à la date d’expiration choisie pa
 
 ## Voir aussi {#voir-aussi}
 
-[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md)
+[9.1 Présentation du serveur MCP](./serveur-mcp.md) · [9.2 Gérer les accès MCP](./mcp-gerer-acces.md) · [1.3 Se connecter à FAP](../1-prise-en-main/se-connecter.md) · [9.6 Utiliser FAP dans Claude](./mcp-utiliser.md) · [9.7 Sécurité et dépannage](./mcp-securite-depannage.md)
