@@ -72,7 +72,7 @@ These settings define what the dashboards and charts show when they open: the un
 <figcaption>Figure 10 – The Default Settings tab</figcaption>
 </figure>
 
-The other tabs, Custom Dashboards, KPI's Goals and Custom Charts, are not needed at the start. You will come back to them once the first metrics are computed.
+The Custom Dashboards and KPI's Goals tabs are not needed at the start. You will come back to them once the first metrics are computed. Since version 8.1, custom charts no longer have a tab in the settings: you create them from Charts › + New (see [2.5.18 Custom Charts](./graphiques-personnalises.md)).
 
 ## 5. Close and start the computation
 
